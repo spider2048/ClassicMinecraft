@@ -10,8 +10,8 @@ function n(e) {
     }
   })(e);
 }
-var r = require("./570.js");
-var o = require("./582.js");
+var r = require("./parse-asn1-asn1.js");
+var o = require("./parse-asn1-aesid.js");
 var a = require("./parse-asn1-fixProc.js");
 var s = require("./browserify-aes-browser.js");
 var c = require("./pbkdf2-browser.js");

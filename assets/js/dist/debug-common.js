@@ -143,7 +143,7 @@ module.exports = function (e) {
     }
     return false;
   };
-  r.humanize = require("./402.js");
+  r.humanize = require("./ms.js");
   Object.keys(e).forEach(function (t) {
     r[t] = e[t];
   });

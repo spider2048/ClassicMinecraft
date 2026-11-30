@@ -27,7 +27,7 @@ function o(e) {
 }
 module.exports = f;
 var a = require("./debug-browser.js")("simple-peer");
-var s = require("./403.js");
+var s = require("./webrtc-support.js");
 var c = require("./inherits.js");
 var u = require("./randombytes-browser.js");
 var l = require("./stream-legacy.js");
