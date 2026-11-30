@@ -259,7 +259,7 @@ function s(e, t) {
     Object.defineProperty(e, n.key, n);
   }
 }
-window.BABYLON = require("./411.js");
+window.BABYLON = require("./babylon-4.0.3.js");
 var c = function () {
   function e() {
     (function (e, t) {
