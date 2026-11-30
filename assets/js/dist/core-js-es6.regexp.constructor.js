@@ -1,5 +1,5 @@
 var n = require("./core-js-_global.js");
-var r = require("./104.js");
+var r = require("./core-js-_inherit-if-required.js");
 var o = require("./core-js-_object-dp.js").f;
 var a = require("./core-js-_object-gopn.js").f;
 var s = require("./core-js-_is-regexp.js");
