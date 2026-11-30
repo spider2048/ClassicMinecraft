@@ -1,0 +1,50 @@
+var n = require("./0.js");
+var r = require("./50.js");
+var o = require("./35.js");
+var a = require("./4.js");
+var s = require("./6.js");
+var c = require("./3.js");
+var u = require("./145.js");
+var l = (require("./5.js").Reflect || {}).construct;
+var h = c(function () {
+  function e() {}
+  return !(l(function () {}, [], e) instanceof e);
+});
+var f = !c(function () {
+  l(function () {});
+});
+n(n.S + n.F * (h || f), "Reflect", {
+  construct: function (e, t) {
+    o(e);
+    a(t);
+    var i = arguments.length < 3 ? e : o(arguments[2]);
+    if (f && !h) {
+      return l(e, t, i);
+    }
+    if (e == i) {
+      switch (t.length) {
+        case 0:
+          return new e();
+        case 1:
+          return new e(t[0]);
+        case 2:
+          return new e(t[0], t[1]);
+        case 3:
+          return new e(t[0], t[1], t[2]);
+        case 4:
+          return new e(t[0], t[1], t[2], t[3]);
+      }
+      var n = [null];
+      n.push.apply(n, t);
+      return new (u.apply(e, n))();
+    }
+    var c = i.prototype;
+    var d = r(s(c) ? c : Object.prototype);
+    var p = Function.apply.call(e, d, t);
+    if (s(p)) {
+      return p;
+    } else {
+      return d;
+    }
+  }
+});

@@ -1,0 +1,28 @@
+var n = require("./6.js");
+var r = require("./4.js");
+function o(e, t) {
+  r(e);
+  if (!n(t) && t !== null) {
+    throw TypeError(t + ": can't set as prototype!");
+  }
+}
+module.exports = {
+  set: Object.setPrototypeOf || ("__proto__" in {} ? function (e, t, n) {
+    try {
+      (n = require("./34.js")(Function.call, require("./29.js").f(Object.prototype, "__proto__").set, 2))(e, []);
+      t = !(e instanceof Array);
+    } catch (e) {
+      t = true;
+    }
+    return function (e, i) {
+      o(e, i);
+      if (t) {
+        e.__proto__ = i;
+      } else {
+        n(e, i);
+      }
+      return e;
+    };
+  }({}, false) : undefined),
+  check: o
+};

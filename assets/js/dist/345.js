@@ -1,0 +1,11 @@
+var n = require("./162.js");
+var r = require("./62.js");
+module.exports = require("./83.js")("Set", function (e) {
+  return function () {
+    return e(this, arguments.length > 0 ? arguments[0] : undefined);
+  };
+}, {
+  add: function (e) {
+    return n.def(r(this, "Set"), e = e === 0 ? 0 : e, e);
+  }
+}, n);

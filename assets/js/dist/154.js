@@ -1,0 +1,31 @@
+var n = require("./35.js");
+var r = require("./20.js");
+var o = require("./64.js");
+var a = require("./10.js");
+module.exports = function (e, t, i, s, c) {
+  n(t);
+  var u = r(e);
+  var l = o(u);
+  var h = a(u.length);
+  var f = c ? h - 1 : 0;
+  var d = c ? -1 : 1;
+  if (i < 2) {
+    while (true) {
+      if (f in l) {
+        s = l[f];
+        f += d;
+        break;
+      }
+      f += d;
+      if (c ? f < 0 : h <= f) {
+        throw TypeError("Reduce of empty array with no initial value");
+      }
+    }
+  }
+  for (; c ? f >= 0 : h > f; f += d) {
+    if (f in l) {
+      s = t(s, l[f], f, u);
+    }
+  }
+  return s;
+};

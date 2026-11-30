@@ -1,0 +1,8 @@
+var n = require("./111.js");
+var r = require("./37.js");
+module.exports = function (e, t, i) {
+  if (n(t)) {
+    throw TypeError("String#" + i + " doesn't accept regex!");
+  }
+  return String(r(e));
+};

@@ -1,0 +1,25 @@
+var n = require("./1.js");
+var r = require("./127.js");
+var o = require("./129.js");
+var a = require("./130.js");
+var s = require("./44.js");
+function c(e) {
+  s.call(this, "digest");
+  this._hash = e;
+}
+n(c, s);
+c.prototype._update = function (e) {
+  this._hash.update(e);
+};
+c.prototype._final = function () {
+  return this._hash.digest();
+};
+module.exports = function (e) {
+  if ((e = e.toLowerCase()) === "md5") {
+    return new r();
+  } else if (e === "rmd160" || e === "ripemd160") {
+    return new o();
+  } else {
+    return new c(a(e));
+  }
+};

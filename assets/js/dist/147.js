@@ -1,0 +1,8 @@
+var n = require("./5.js").parseInt;
+var r = require("./76.js").trim;
+var o = require("./103.js");
+var a = /^[-+]?0[xX]/;
+module.exports = n(o + "08") !== 8 || n(o + "0x16") !== 22 ? function (e, t) {
+  var i = r(String(e), 3);
+  return n(i, t >>> 0 || (a.test(i) ? 16 : 10));
+} : n;

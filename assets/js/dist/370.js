@@ -1,0 +1,16 @@
+var n = require("./0.js");
+var r = require("./4.js");
+var o = Object.preventExtensions;
+n(n.S, "Reflect", {
+  preventExtensions: function (e) {
+    r(e);
+    try {
+      if (o) {
+        o(e);
+      }
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+});

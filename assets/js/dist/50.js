@@ -1,0 +1,37 @@
+var n = require("./4.js");
+var r = require("./141.js");
+var o = require("./99.js");
+var a = require("./98.js")("IE_PROTO");
+function s() {}
+function c() {
+  var e;
+  var t = require("./95.js")("iframe");
+  var n = o.length;
+  t.style.display = "none";
+  require("./101.js").appendChild(t);
+  t.src = "javascript:";
+  (e = t.contentWindow.document).open();
+  e.write("<script>document.F=Object</script>");
+  e.close();
+  c = e.F;
+  while (n--) {
+    delete c.prototype[o[n]];
+  }
+  return c();
+}
+module.exports = Object.create || function (e, t) {
+  var i;
+  if (e !== null) {
+    s.prototype = n(e);
+    i = new s();
+    s.prototype = null;
+    i[a] = e;
+  } else {
+    i = c();
+  }
+  if (t === undefined) {
+    return i;
+  } else {
+    return r(i, t);
+  }
+};

@@ -1,0 +1,1 @@
+module.exports = require("./42.js").EventEmitter;

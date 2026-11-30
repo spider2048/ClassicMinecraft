@@ -1,0 +1,1 @@
+require("./59.js")("Array");

@@ -1,0 +1,14 @@
+var n = require("./0.js");
+var r = require("./107.js");
+var o = Math.exp;
+n(n.S + n.F * require("./3.js")(function () {
+  return !Math.sinh(-2e-17) != -2e-17;
+}), "Math", {
+  sinh: function (e) {
+    if (Math.abs(e = +e) < 1) {
+      return (r(e) - r(-e)) / 2;
+    } else {
+      return (o(e - 1) - o(-e - 1)) * (Math.E / 2);
+    }
+  }
+});

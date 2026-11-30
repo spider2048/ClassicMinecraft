@@ -1,0 +1,37 @@
+var n = require("./0.js");
+var r = require("./84.js");
+var o = require("./121.js");
+var a = require("./4.js");
+var s = require("./49.js");
+var c = require("./10.js");
+var u = require("./6.js");
+var l = require("./5.js").ArrayBuffer;
+var h = require("./67.js");
+var f = o.ArrayBuffer;
+var d = o.DataView;
+var p = r.ABV && l.isView;
+var m = f.prototype.slice;
+var g = r.VIEW;
+n(n.G + n.W + n.F * (l !== f), {
+  ArrayBuffer: f
+});
+n(n.S + n.F * !r.CONSTR, "ArrayBuffer", {
+  isView: function (e) {
+    return p && p(e) || u(e) && g in e;
+  }
+});
+n(n.P + n.U + n.F * require("./3.js")(function () {
+  return !new f(2).slice(1, undefined).byteLength;
+}), "ArrayBuffer", {
+  slice: function (e, t) {
+    if (m !== undefined && t === undefined) {
+      return m.call(a(this), e);
+    }
+    var i = a(this).byteLength;
+    for (var n = s(e, i), r = s(t === undefined ? i : t, i), o = new (h(this, f))(c(r - n)), u = new d(this), l = new d(o), p = 0; n < r;) {
+      l.setUint8(p++, u.getUint8(n++));
+    }
+    return o;
+  }
+});
+require("./59.js")("ArrayBuffer");

@@ -1,0 +1,28 @@
+function n(e) {
+  return (n = typeof Symbol == "function" && typeof Symbol.iterator == "symbol" ? function (e) {
+    return typeof e;
+  } : function (e) {
+    if (e && typeof Symbol == "function" && e.constructor === Symbol && e !== Symbol.prototype) {
+      return "symbol";
+    } else {
+      return typeof e;
+    }
+  })(e);
+}
+var r = require("./24.js");
+var o = require("./51.js").f;
+var a = {}.toString;
+var s = (typeof window == "undefined" ? "undefined" : n(window)) == "object" && window && Object.getOwnPropertyNames ? Object.getOwnPropertyNames(window) : [];
+module.exports.f = function (e) {
+  if (s && a.call(e) == "[object Window]") {
+    return function (e) {
+      try {
+        return o(e);
+      } catch (e) {
+        return s.slice();
+      }
+    }(e);
+  } else {
+    return o(r(e));
+  }
+};

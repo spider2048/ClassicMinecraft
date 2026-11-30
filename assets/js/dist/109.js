@@ -1,0 +1,76 @@
+var n = require("./47.js");
+var r = require("./0.js");
+var o = require("./19.js");
+var a = require("./23.js");
+var s = require("./57.js");
+var c = require("./152.js");
+var u = require("./56.js");
+var l = require("./52.js");
+var h = require("./8.js")("iterator");
+var f = ![].keys || !("next" in [].keys());
+function d() {
+  return this;
+}
+module.exports = function (e, t, i, p, m, g, _) {
+  c(i, t, p);
+  var v;
+  var y;
+  var b;
+  function E(e) {
+    if (!f && e in S) {
+      return S[e];
+    }
+    switch (e) {
+      case "keys":
+      case "values":
+        return function () {
+          return new i(this, e);
+        };
+    }
+    return function () {
+      return new i(this, e);
+    };
+  }
+  var T = t + " Iterator";
+  var A = m == "values";
+  var x = false;
+  var S = e.prototype;
+  var C = S[h] || S["@@iterator"] || m && S[m];
+  var P = C || E(m);
+  var R = m ? A ? E("entries") : P : undefined;
+  var M = t == "Array" && S.entries || C;
+  if (M && (b = l(M.call(new e()))) !== Object.prototype && b.next) {
+    u(b, T, true);
+    if (!n && typeof b[h] != "function") {
+      a(b, h, d);
+    }
+  }
+  if (A && C && C.name !== "values") {
+    x = true;
+    P = function () {
+      return C.call(this);
+    };
+  }
+  if ((!n || !!_) && (!!f || !!x || !S[h])) {
+    a(S, h, P);
+  }
+  s[t] = P;
+  s[T] = d;
+  if (m) {
+    v = {
+      values: A ? P : E("values"),
+      keys: g ? P : E("keys"),
+      entries: R
+    };
+    if (_) {
+      for (y in v) {
+        if (!(y in S)) {
+          o(S, y, v[y]);
+        }
+      }
+    } else {
+      r(r.P + r.F * (f || x), t, v);
+    }
+  }
+  return v;
+};

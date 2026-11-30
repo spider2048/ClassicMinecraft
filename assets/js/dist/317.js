@@ -1,0 +1,8 @@
+var n = require("./0.js");
+var r = require("./24.js");
+var o = [].join;
+n(n.P + n.F * (require("./64.js") != Object || !require("./26.js")(o)), "Array", {
+  join: function (e) {
+    return o.call(r(this), e === undefined ? "," : e);
+  }
+});

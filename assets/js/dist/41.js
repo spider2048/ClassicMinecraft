@@ -1,0 +1,1 @@
+module.exports = require("./394.js").Promise;

@@ -1,0 +1,41 @@
+var n = require("./34.js");
+var r = require("./0.js");
+var o = require("./20.js");
+var a = require("./153.js");
+var s = require("./113.js");
+var c = require("./10.js");
+var u = require("./114.js");
+var l = require("./115.js");
+r(r.S + r.F * !require("./77.js")(function (e) {
+  Array.from(e);
+}), "Array", {
+  from: function (e) {
+    var t;
+    var i;
+    var r;
+    var h;
+    var f = o(e);
+    var d = typeof this == "function" ? this : Array;
+    var p = arguments.length;
+    var m = p > 1 ? arguments[1] : undefined;
+    var g = m !== undefined;
+    var _ = 0;
+    var v = l(f);
+    if (g) {
+      m = n(m, p > 2 ? arguments[2] : undefined, 2);
+    }
+    if (v == null || d == Array && s(v)) {
+      for (i = new d(t = c(f.length)); t > _; _++) {
+        u(i, _, g ? m(f[_], _) : f[_]);
+      }
+    } else {
+      h = v.call(f);
+      i = new d();
+      for (; !(r = h.next()).done; _++) {
+        u(i, _, g ? a(h, m, [r.value, _], true) : r.value);
+      }
+    }
+    i.length = _;
+    return i;
+  }
+});

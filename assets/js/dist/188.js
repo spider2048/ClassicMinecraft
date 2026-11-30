@@ -1,0 +1,11 @@
+var n = {};
+module.exports = n;
+var r = 13;
+var o = 1 << r++;
+var a = 1 << r++;
+var s = 1 << r++;
+n.ID_MASK = 511;
+n.VAR_MASK = 7680;
+n.SOLID_BIT = o;
+n.OPAQUE_BIT = a;
+n.OBJECT_BIT = s;

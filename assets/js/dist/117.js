@@ -1,0 +1,23 @@
+var n = require("./58.js");
+var r = require("./156.js");
+var o = require("./57.js");
+var a = require("./24.js");
+module.exports = require("./109.js")(Array, "Array", function (e, t) {
+  this._t = a(e);
+  this._i = 0;
+  this._k = t;
+}, function () {
+  var e = this._t;
+  var t = this._k;
+  var i = this._i++;
+  if (!e || i >= e.length) {
+    this._t = undefined;
+    return r(1);
+  } else {
+    return r(0, t == "keys" ? i : t == "values" ? e[i] : [i, e[i]]);
+  }
+}, "values");
+o.Arguments = o.Array;
+n("keys");
+n("values");
+n("entries");

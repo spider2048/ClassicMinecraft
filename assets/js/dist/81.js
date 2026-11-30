@@ -1,0 +1,36 @@
+var n = require("./34.js");
+var r = require("./153.js");
+var o = require("./113.js");
+var a = require("./4.js");
+var s = require("./10.js");
+var c = require("./115.js");
+var u = {};
+var l = {};
+(exports = module.exports = function (e, t, i, h, f) {
+  var d;
+  var p;
+  var m;
+  var g;
+  var _ = f ? function () {
+    return e;
+  } : c(e);
+  var v = n(i, h, t ? 2 : 1);
+  var y = 0;
+  if (typeof _ != "function") {
+    throw TypeError(e + " is not iterable!");
+  }
+  if (o(_)) {
+    for (d = s(e.length); d > y; y++) {
+      if ((g = t ? v(a(p = e[y])[0], p[1]) : v(e[y])) === u || g === l) {
+        return g;
+      }
+    }
+  } else {
+    for (m = _.call(e); !(p = m.next()).done;) {
+      if ((g = r(m, v, p.value, t)) === u || g === l) {
+        return g;
+      }
+    }
+  }
+}).BREAK = u;
+exports.RETURN = l;

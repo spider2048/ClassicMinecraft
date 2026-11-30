@@ -1,0 +1,4 @@
+var n = require("./0.js");
+n(n.S, "Number", {
+  MAX_SAFE_INTEGER: 9007199254740991
+});

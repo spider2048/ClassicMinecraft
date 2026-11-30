@@ -1,0 +1,16 @@
+var n = require("./0.js");
+var r = require("./107.js");
+var o = Math.exp;
+n(n.S, "Math", {
+  tanh: function (e) {
+    var t = r(e = +e);
+    var i = r(-e);
+    if (t == Infinity) {
+      return 1;
+    } else if (i == Infinity) {
+      return -1;
+    } else {
+      return (t - i) / (o(e) + o(-e));
+    }
+  }
+});

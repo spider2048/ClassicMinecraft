@@ -1,0 +1,13 @@
+var n = require("./0.js");
+var r = require("./74.js")(false);
+var o = [].indexOf;
+var a = !!o && 1 / [1].indexOf(1, -0) < 0;
+n(n.P + n.F * (a || !require("./26.js")(o)), "Array", {
+  indexOf: function (e) {
+    if (a) {
+      return o.apply(this, arguments) || 0;
+    } else {
+      return r(this, e, arguments[1]);
+    }
+  }
+});
