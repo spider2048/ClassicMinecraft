@@ -1,4 +1,4 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = Math.atanh;
 n(n.S + n.F * (!r || !(1 / r(-0) < 0)), "Math", {
   atanh: function (e) {

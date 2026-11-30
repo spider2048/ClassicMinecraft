@@ -1,5 +1,5 @@
-var n = require("./29.js");
-var r = require("./0.js");
+var n = require("./core-js-_object-gopd.js");
+var r = require("./core-js-_export.js");
 var o = require("./4.js");
 r(r.S, "Reflect", {
   getOwnPropertyDescriptor: function (e, t) {

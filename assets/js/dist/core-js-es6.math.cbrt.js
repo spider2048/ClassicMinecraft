@@ -1,4 +1,4 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = require("./core-js-_math-sign.js");
 n(n.S, "Math", {
   cbrt: function (e) {

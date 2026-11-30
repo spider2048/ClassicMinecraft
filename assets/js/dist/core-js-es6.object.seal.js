@@ -1,4 +1,4 @@
-var n = require("./6.js");
+var n = require("./core-js-_is-object.js");
 var r = require("./core-js-_meta.js").onFreeze;
 require("./core-js-_object-sap.js")("seal", function (e) {
   return function (t) {

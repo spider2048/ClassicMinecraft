@@ -1,4 +1,4 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 n(n.P, "String", {
-  repeat: require("./105.js")
+  repeat: require("./core-js-_string-repeat.js")
 });

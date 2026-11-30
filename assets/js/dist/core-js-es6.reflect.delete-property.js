@@ -1,5 +1,5 @@
-var n = require("./0.js");
-var r = require("./29.js").f;
+var n = require("./core-js-_export.js");
+var r = require("./core-js-_object-gopd.js").f;
 var o = require("./4.js");
 n(n.S, "Reflect", {
   deleteProperty: function (e, t) {

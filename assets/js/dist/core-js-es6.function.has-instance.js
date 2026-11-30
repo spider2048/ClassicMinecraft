@@ -1,6 +1,6 @@
-var n = require("./6.js");
+var n = require("./core-js-_is-object.js");
 var r = require("./core-js-_object-gpo.js");
-var o = require("./8.js")("hasInstance");
+var o = require("./core-js-_wks.js")("hasInstance");
 var a = Function.prototype;
 if (!(o in a)) {
   require("./core-js-_object-dp.js").f(a, o, {

@@ -1,4 +1,4 @@
-var n = require("./6.js");
+var n = require("./core-js-_is-object.js");
 var r = require("./4.js");
 function o(e, t) {
   r(e);
@@ -9,7 +9,7 @@ function o(e, t) {
 module.exports = {
   set: Object.setPrototypeOf || ("__proto__" in {} ? function (e, t, n) {
     try {
-      (n = require("./core-js-_ctx.js")(Function.call, require("./29.js").f(Object.prototype, "__proto__").set, 2))(e, []);
+      (n = require("./core-js-_ctx.js")(Function.call, require("./core-js-_object-gopd.js").f(Object.prototype, "__proto__").set, 2))(e, []);
       t = !(e instanceof Array);
     } catch (e) {
       t = true;

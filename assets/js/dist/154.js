@@ -1,7 +1,7 @@
 var n = require("./core-js-_a-function.js");
 var r = require("./core-js-_to-object.js");
 var o = require("./core-js-_iobject.js");
-var a = require("./10.js");
+var a = require("./core-js-_to-length.js");
 module.exports = function (e, t, i, s, c) {
   n(t);
   var u = r(e);

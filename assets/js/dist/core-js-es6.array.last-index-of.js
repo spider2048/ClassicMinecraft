@@ -1,10 +1,10 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = require("./core-js-_to-iobject.js");
 var o = require("./core-js-_to-integer.js");
-var a = require("./10.js");
+var a = require("./core-js-_to-length.js");
 var s = [].lastIndexOf;
 var c = !!s && 1 / [1].lastIndexOf(1, -0) < 0;
-n(n.P + n.F * (c || !require("./26.js")(s)), "Array", {
+n(n.P + n.F * (c || !require("./core-js-_strict-method.js")(s)), "Array", {
   lastIndexOf: function (e) {
     if (c) {
       return s.apply(this, arguments) || 0;

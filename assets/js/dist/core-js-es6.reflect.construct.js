@@ -1,8 +1,8 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = require("./50.js");
 var o = require("./core-js-_a-function.js");
 var a = require("./4.js");
-var s = require("./6.js");
+var s = require("./core-js-_is-object.js");
 var c = require("./core-js-_fails.js");
 var u = require("./145.js");
 var l = (require("./core-js-_global.js").Reflect || {}).construct;

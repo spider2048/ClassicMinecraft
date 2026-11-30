@@ -1,5 +1,5 @@
 var n = require("./core-js-_to-integer.js");
-var r = require("./10.js");
+var r = require("./core-js-_to-length.js");
 module.exports = function (e) {
   if (e === undefined) {
     return 0;

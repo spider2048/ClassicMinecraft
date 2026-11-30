@@ -1,4 +1,4 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = Math.imul;
 n(n.S + n.F * require("./core-js-_fails.js")(function () {
   return r(4294967295, 5) != -5 || r.length != 2;

@@ -1,7 +1,7 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = require("./core-js-_to-integer.js");
-var o = require("./149.js");
-var a = require("./105.js");
+var o = require("./core-js-_a-number-value.js");
+var a = require("./core-js-_string-repeat.js");
 var s = 1 .toFixed;
 var c = Math.floor;
 var u = [0, 0, 0, 0, 0, 0];

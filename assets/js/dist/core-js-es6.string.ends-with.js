@@ -1,6 +1,6 @@
-var n = require("./0.js");
-var r = require("./10.js");
-var o = require("./110.js");
+var n = require("./core-js-_export.js");
+var r = require("./core-js-_to-length.js");
+var o = require("./core-js-_string-context.js");
 var a = "".endsWith;
 n(n.P + n.F * require("./112.js")("endsWith"), "String", {
   endsWith: function (e) {

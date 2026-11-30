@@ -1,8 +1,8 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = require("./165.js");
 var o = require("./core-js-_to-iobject.js");
-var a = require("./29.js");
-var s = require("./114.js");
+var a = require("./core-js-_object-gopd.js");
+var s = require("./core-js-_create-property.js");
 n(n.S, "Object", {
   getOwnPropertyDescriptors: function (e) {
     var t;

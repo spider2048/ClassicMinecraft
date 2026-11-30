@@ -1,5 +1,5 @@
 var n = require("./core-js-_object-dp.js");
-var r = require("./0.js");
+var r = require("./core-js-_export.js");
 var o = require("./4.js");
 var a = require("./core-js-_to-primitive.js");
 r(r.S + r.F * require("./core-js-_fails.js")(function () {

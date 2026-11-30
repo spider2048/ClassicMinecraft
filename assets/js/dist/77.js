@@ -1,4 +1,4 @@
-var n = require("./8.js")("iterator");
+var n = require("./core-js-_wks.js")("iterator");
 var r = false;
 try {
   var o = [7][n]();

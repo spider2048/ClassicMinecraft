@@ -1,4 +1,4 @@
-var n = require("./6.js");
+var n = require("./core-js-_is-object.js");
 var r = require("./102.js").set;
 module.exports = function (e, t, i) {
   var o;

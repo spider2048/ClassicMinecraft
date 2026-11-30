@@ -1,4 +1,4 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = require("./102.js");
 if (r) {
   n(n.S, "Reflect", {

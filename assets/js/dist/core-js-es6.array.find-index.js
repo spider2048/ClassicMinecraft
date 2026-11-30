@@ -1,4 +1,4 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = require("./31.js")(6);
 var o = "findIndex";
 var a = true;

@@ -1,5 +1,5 @@
-var n = require("./10.js");
-var r = require("./105.js");
+var n = require("./core-js-_to-length.js");
+var r = require("./core-js-_string-repeat.js");
 var o = require("./core-js-_defined.js");
 module.exports = function (e, t, i, a) {
   var s = String(o(e));

@@ -1,4 +1,4 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = Math.asinh;
 n(n.S + n.F * (!r || !(1 / r(0) > 0)), "Math", {
   asinh: function e(t) {

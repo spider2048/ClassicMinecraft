@@ -1,6 +1,6 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = require("./154.js");
-n(n.P + n.F * !require("./26.js")([].reduceRight, true), "Array", {
+n(n.P + n.F * !require("./core-js-_strict-method.js")([].reduceRight, true), "Array", {
   reduceRight: function (e) {
     return r(this, e, arguments.length, arguments[1], true);
   }

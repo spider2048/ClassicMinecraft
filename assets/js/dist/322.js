@@ -1,6 +1,6 @@
-var n = require("./6.js");
-var r = require("./100.js");
-var o = require("./8.js")("species");
+var n = require("./core-js-_is-object.js");
+var r = require("./core-js-_is-array.js");
+var o = require("./core-js-_wks.js")("species");
 module.exports = function (e) {
   var t;
   if (r(e)) {

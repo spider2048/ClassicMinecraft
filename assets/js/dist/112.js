@@ -1,4 +1,4 @@
-var n = require("./8.js")("match");
+var n = require("./core-js-_wks.js")("match");
 module.exports = function (e) {
   var t = /./;
   try {

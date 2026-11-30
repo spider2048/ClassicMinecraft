@@ -10,7 +10,7 @@ function n(e) {
   })(e);
 }
 var r = require("./core-js-_uid.js")("meta");
-var o = require("./6.js");
+var o = require("./core-js-_is-object.js");
 var a = require("./core-js-_has.js");
 var s = require("./core-js-_object-dp.js").f;
 var c = 0;

@@ -7,7 +7,7 @@ var e = require("./15.js");
  */
 var n = require("./398.js");
 var r = require("./399.js");
-var o = require("./core-js-_is-array.js");
+var o = require("./core-js-_is-array-stringtag.js");
 function a() {
   if (c.TYPED_ARRAY_SUPPORT) {
     return 2147483647;

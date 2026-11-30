@@ -1,4 +1,4 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = require("./core-js-_to-object.js");
 var o = require("./core-js-_to-primitive.js");
 n(n.P + n.F * require("./core-js-_fails.js")(function () {

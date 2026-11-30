@@ -1,4 +1,4 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = require("./core-js-_math-expm1.js");
 var o = Math.exp;
 n(n.S + n.F * require("./core-js-_fails.js")(function () {

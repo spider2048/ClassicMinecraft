@@ -1,12 +1,12 @@
 var n = require("./core-js-_library.js");
-var r = require("./0.js");
+var r = require("./core-js-_export.js");
 var o = require("./core-js-_redefine.js");
 var a = require("./core-js-_hide.js");
 var s = require("./core-js-_iterators.js");
 var c = require("./152.js");
 var u = require("./56.js");
 var l = require("./core-js-_object-gpo.js");
-var h = require("./8.js")("iterator");
+var h = require("./core-js-_wks.js")("iterator");
 var f = ![].keys || !("next" in [].keys());
 function d() {
   return this;

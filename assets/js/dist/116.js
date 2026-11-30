@@ -1,6 +1,6 @@
 var n = require("./core-js-_to-object.js");
-var r = require("./core-js-_to-length.js");
-var o = require("./10.js");
+var r = require("./core-js-_to-absolute-index.js");
+var o = require("./core-js-_to-length.js");
 module.exports = function (e) {
   var t = n(this);
   var i = o(t.length);

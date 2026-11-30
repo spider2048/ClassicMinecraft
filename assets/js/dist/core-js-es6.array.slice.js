@@ -1,8 +1,8 @@
-var n = require("./0.js");
-var r = require("./101.js");
+var n = require("./core-js-_export.js");
+var r = require("./core-js-_html.js");
 var o = require("./core-js-_cof.js");
-var a = require("./core-js-_to-length.js");
-var s = require("./10.js");
+var a = require("./core-js-_to-absolute-index.js");
+var s = require("./core-js-_to-length.js");
 var c = [].slice;
 n(n.P + n.F * require("./core-js-_fails.js")(function () {
   if (r) {

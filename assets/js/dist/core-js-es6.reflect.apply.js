@@ -1,4 +1,4 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = require("./core-js-_a-function.js");
 var o = require("./4.js");
 var a = (require("./core-js-_global.js").Reflect || {}).apply;

@@ -3,7 +3,7 @@ var n = require("./27.js");
 var r = require("./86.js");
 module.exports = y;
 var o;
-var a = require("./core-js-_is-array.js");
+var a = require("./core-js-_is-array-stringtag.js");
 y.ReadableState = v;
 require("./42.js").EventEmitter;
 function s(e, t) {

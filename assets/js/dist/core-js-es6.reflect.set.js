@@ -1,11 +1,11 @@
 var n = require("./core-js-_object-dp.js");
-var r = require("./29.js");
+var r = require("./core-js-_object-gopd.js");
 var o = require("./core-js-_object-gpo.js");
 var a = require("./core-js-_has.js");
-var s = require("./0.js");
+var s = require("./core-js-_export.js");
 var c = require("./core-js-_property-desc.js");
 var u = require("./4.js");
-var l = require("./6.js");
+var l = require("./core-js-_is-object.js");
 s(s.S, "Reflect", {
   set: function e(t, i, s) {
     var h;

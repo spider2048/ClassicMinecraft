@@ -1,6 +1,6 @@
 var n = require("./core-js-_global.js");
-var r = require("./0.js");
-var o = require("./82.js");
+var r = require("./core-js-_export.js");
+var o = require("./core-js-_user-agent.js");
 var a = [].slice;
 var s = /MSIE .\./.test(o);
 function c(e) {

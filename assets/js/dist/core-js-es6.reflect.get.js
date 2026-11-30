@@ -1,8 +1,8 @@
-var n = require("./29.js");
+var n = require("./core-js-_object-gopd.js");
 var r = require("./core-js-_object-gpo.js");
 var o = require("./core-js-_has.js");
-var a = require("./0.js");
-var s = require("./6.js");
+var a = require("./core-js-_export.js");
+var s = require("./core-js-_is-object.js");
 var c = require("./4.js");
 a(a.S, "Reflect", {
   get: function e(t, i) {

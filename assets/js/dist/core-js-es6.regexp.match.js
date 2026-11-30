@@ -1,7 +1,7 @@
 var n = require("./4.js");
-var r = require("./10.js");
+var r = require("./core-js-_to-length.js");
 var o = require("./119.js");
-var a = require("./79.js");
+var a = require("./core-js-_regexp-exec-abstract.js");
 require("./80.js")("match", 1, function (e, t, i, s) {
   return [function (i) {
     var n = e(this);

@@ -1,6 +1,6 @@
 var n = require("./core-js-_to-iobject.js");
-var r = require("./10.js");
-var o = require("./core-js-_to-length.js");
+var r = require("./core-js-_to-length.js");
+var o = require("./core-js-_to-absolute-index.js");
 module.exports = function (e) {
   return function (t, i, a) {
     var s;

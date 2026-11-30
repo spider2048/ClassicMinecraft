@@ -1,6 +1,6 @@
 var n = require("./4.js");
-var r = require("./6.js");
-var o = require("./160.js");
+var r = require("./core-js-_is-object.js");
+var o = require("./core-js-_new-promise-capability.js");
 module.exports = function (e, t) {
   n(e);
   if (r(t) && t.constructor === e) {

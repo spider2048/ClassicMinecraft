@@ -1,6 +1,6 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = require("./166.js");
-var o = require("./82.js");
+var o = require("./core-js-_user-agent.js");
 n(n.P + n.F * /Version\/10\.\d+(\.\d+)? Safari\//.test(o), "String", {
   padEnd: function (e) {
     return r(this, e, arguments.length > 1 ? arguments[1] : undefined, false);

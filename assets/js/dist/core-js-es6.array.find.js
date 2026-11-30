@@ -1,4 +1,4 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = require("./31.js")(5);
 var o = true;
 if ("find" in []) {

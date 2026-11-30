@@ -1,6 +1,6 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = require("./31.js")(0);
-var o = require("./26.js")([].forEach, true);
+var o = require("./core-js-_strict-method.js")([].forEach, true);
 n(n.P + n.F * !o, "Array", {
   forEach: function (e) {
     return r(this, e, arguments[1]);

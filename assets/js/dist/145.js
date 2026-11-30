@@ -1,6 +1,6 @@
 var n = require("./core-js-_a-function.js");
-var r = require("./6.js");
-var o = require("./146.js");
+var r = require("./core-js-_is-object.js");
+var o = require("./core-js-_invoke.js");
 var a = [].slice;
 var s = {};
 module.exports = Function.bind || function (e) {

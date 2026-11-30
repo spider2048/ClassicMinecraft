@@ -1,4 +1,4 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = require("./120.js");
 n(n.G + n.B, {
   setImmediate: r.set,

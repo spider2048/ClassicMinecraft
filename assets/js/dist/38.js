@@ -13,8 +13,8 @@ if (require("./core-js-_descriptors.js")) {
   var r = require("./core-js-_library.js");
   var o = require("./core-js-_global.js");
   var a = require("./core-js-_fails.js");
-  var s = require("./0.js");
-  var c = require("./84.js");
+  var s = require("./core-js-_export.js");
+  var c = require("./core-js-_typed.js");
   var u = require("./121.js");
   var l = require("./core-js-_ctx.js");
   var h = require("./core-js-_an-instance.js");
@@ -22,13 +22,13 @@ if (require("./core-js-_descriptors.js")) {
   var d = require("./core-js-_hide.js");
   var p = require("./core-js-_redefine-all.js");
   var m = require("./core-js-_to-integer.js");
-  var g = require("./10.js");
+  var g = require("./core-js-_to-length.js");
   var _ = require("./164.js");
-  var v = require("./core-js-_to-length.js");
+  var v = require("./core-js-_to-absolute-index.js");
   var y = require("./core-js-_to-primitive.js");
   var b = require("./core-js-_has.js");
   var E = require("./core-js-_classof.js");
-  var T = require("./6.js");
+  var T = require("./core-js-_is-object.js");
   var A = require("./core-js-_to-object.js");
   var x = require("./core-js-_is-array-iter.js");
   var S = require("./50.js");
@@ -36,7 +36,7 @@ if (require("./core-js-_descriptors.js")) {
   var P = require("./core-js-_object-gopn.js").f;
   var R = require("./115.js");
   var M = require("./core-js-_uid.js");
-  var O = require("./8.js");
+  var O = require("./core-js-_wks.js");
   var w = require("./31.js");
   var I = require("./74.js");
   var D = require("./67.js");
@@ -47,7 +47,7 @@ if (require("./core-js-_descriptors.js")) {
   var k = require("./116.js");
   var U = require("./155.js");
   var V = require("./core-js-_object-dp.js");
-  var G = require("./29.js");
+  var G = require("./core-js-_object-gopd.js");
   var z = V.f;
   var j = G.f;
   var H = o.RangeError;

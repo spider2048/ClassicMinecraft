@@ -8,7 +8,7 @@ function c() {
   var t = require("./95.js")("iframe");
   var n = o.length;
   t.style.display = "none";
-  require("./101.js").appendChild(t);
+  require("./core-js-_html.js").appendChild(t);
   t.src = "javascript:";
   (e = t.contentWindow.document).open();
   e.write("<script>document.F=Object</script>");

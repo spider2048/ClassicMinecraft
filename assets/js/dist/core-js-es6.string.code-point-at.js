@@ -1,5 +1,5 @@
-var n = require("./0.js");
-var r = require("./108.js")(false);
+var n = require("./core-js-_export.js");
+var r = require("./core-js-_string-at.js")(false);
 n(n.P, "String", {
   codePointAt: function (e) {
     return r(this, e);

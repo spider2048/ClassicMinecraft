@@ -1,5 +1,5 @@
-var n = require("./0.js");
-var r = require("./114.js");
+var n = require("./core-js-_export.js");
+var r = require("./core-js-_create-property.js");
 n(n.S + n.F * require("./core-js-_fails.js")(function () {
   function e() {}
   return !(Array.of.call(e) instanceof e);

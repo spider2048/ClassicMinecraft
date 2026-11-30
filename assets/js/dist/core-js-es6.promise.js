@@ -6,17 +6,17 @@ var s = require("./core-js-_library.js");
 var c = require("./core-js-_global.js");
 var u = require("./core-js-_ctx.js");
 var l = require("./core-js-_classof.js");
-var h = require("./0.js");
-var f = require("./6.js");
+var h = require("./core-js-_export.js");
+var f = require("./core-js-_is-object.js");
 var d = require("./core-js-_a-function.js");
 var p = require("./core-js-_an-instance.js");
 var m = require("./81.js");
 var g = require("./67.js");
 var _ = require("./120.js").set;
 var v = require("./342.js")();
-var y = require("./160.js");
+var y = require("./core-js-_new-promise-capability.js");
 var b = require("./core-js-_perform.js");
-var E = require("./82.js");
+var E = require("./core-js-_user-agent.js");
 var T = require("./161.js");
 var A = c.TypeError;
 var x = c.process;
@@ -29,7 +29,7 @@ var O = r = y.f;
 var w = !!function () {
   try {
     var e = P.resolve(1);
-    var t = (e.constructor = {})[require("./8.js")("species")] = function (e) {
+    var t = (e.constructor = {})[require("./core-js-_wks.js")("species")] = function (e) {
       e(M, M);
     };
     return (R || typeof PromiseRejectionEvent == "function") && e.then(M) instanceof t && C.indexOf("6.6") !== 0 && E.indexOf("Chrome/66") === -1;

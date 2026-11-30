@@ -1,4 +1,4 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 var r = Math.exp;
 n(n.S, "Math", {
   cosh: function (e) {

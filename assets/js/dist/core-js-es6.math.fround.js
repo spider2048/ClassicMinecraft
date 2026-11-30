@@ -1,4 +1,4 @@
-var n = require("./0.js");
+var n = require("./core-js-_export.js");
 n(n.S, "Math", {
-  fround: require("./275.js")
+  fround: require("./core-js-_math-fround.js")
 });

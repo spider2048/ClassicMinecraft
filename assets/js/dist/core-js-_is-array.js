@@ -1,4 +1,4 @@
-var i = {}.toString;
+var n = require("./core-js-_cof.js");
 module.exports = Array.isArray || function (e) {
-  return i.call(e) == "[object Array]";
+  return n(e) == "Array";
 };

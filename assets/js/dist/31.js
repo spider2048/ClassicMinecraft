@@ -1,7 +1,7 @@
 var n = require("./core-js-_ctx.js");
 var r = require("./core-js-_iobject.js");
 var o = require("./core-js-_to-object.js");
-var a = require("./10.js");
+var a = require("./core-js-_to-length.js");
 var s = require("./core-js-_array-species-create.js");
 module.exports = function (e, t) {
   var i = e == 1;

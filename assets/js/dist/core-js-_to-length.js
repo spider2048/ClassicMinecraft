@@ -1,10 +1,9 @@
 var n = require("./core-js-_to-integer.js");
-var r = Math.max;
-var o = Math.min;
-module.exports = function (e, t) {
-  if ((e = n(e)) < 0) {
-    return r(e + t, 0);
+var r = Math.min;
+module.exports = function (e) {
+  if (e > 0) {
+    return r(n(e), 9007199254740991);
   } else {
-    return o(e, t);
+    return 0;
   }
 };

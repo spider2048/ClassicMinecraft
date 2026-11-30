@@ -1,6 +1,6 @@
 var n = require("./4.js");
 var r = require("./core-js-_same-value.js");
-var o = require("./79.js");
+var o = require("./core-js-_regexp-exec-abstract.js");
 require("./80.js")("search", 1, function (e, t, i, a) {
   return [function (i) {
     var n = e(this);

@@ -11,7 +11,7 @@ var f = /a/g;
 var d = /a/g;
 var p = new u(f) !== f;
 if (require("./core-js-_descriptors.js") && (!p || require("./core-js-_fails.js")(function () {
-  d[require("./8.js")("match")] = false;
+  d[require("./core-js-_wks.js")("match")] = false;
   return u(f) != f || u(d) == d || u(f, "i") != "/a/i";
 }))) {
   u = function (e, t) {

@@ -1,1 +1,1 @@
-exports.f = require("./8.js");
+exports.f = require("./core-js-_wks.js");

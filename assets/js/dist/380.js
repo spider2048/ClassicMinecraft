@@ -1,1 +1,1 @@
-require("./139.js")("asyncIterator");
+require("./core-js-_wks-define.js")("asyncIterator");
