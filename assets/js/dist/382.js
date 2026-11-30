@@ -1,6 +1,6 @@
 var n = require("./0.js");
 var r = require("./165.js");
-var o = require("./24.js");
+var o = require("./core-js-_to-iobject.js");
 var a = require("./29.js");
 var s = require("./114.js");
 n(n.S, "Object", {

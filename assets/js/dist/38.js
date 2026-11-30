@@ -30,7 +30,7 @@ if (require("./core-js-_descriptors.js")) {
   var E = require("./core-js-_classof.js");
   var T = require("./6.js");
   var A = require("./core-js-_to-object.js");
-  var x = require("./113.js");
+  var x = require("./core-js-_is-array-iter.js");
   var S = require("./50.js");
   var C = require("./core-js-_object-gpo.js");
   var P = require("./core-js-_object-gopn.js").f;

@@ -1,6 +1,6 @@
 var n = require("./6.js");
 var r = require("./core-js-_meta.js").onFreeze;
-require("./30.js")("freeze", function (e) {
+require("./core-js-_object-sap.js")("freeze", function (e) {
   return function (t) {
     if (e && n(t)) {
       return e(r(t));

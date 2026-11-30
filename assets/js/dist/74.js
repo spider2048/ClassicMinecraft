@@ -1,4 +1,4 @@
-var n = require("./24.js");
+var n = require("./core-js-_to-iobject.js");
 var r = require("./10.js");
 var o = require("./core-js-_to-length.js");
 module.exports = function (e) {

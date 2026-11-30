@@ -1,4 +1,4 @@
-var n = require("./111.js");
+var n = require("./core-js-_is-regexp.js");
 var r = require("./4.js");
 var o = require("./67.js");
 var a = require("./119.js");

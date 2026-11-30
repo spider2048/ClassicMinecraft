@@ -9,7 +9,7 @@ function n(e) {
     }
   })(e);
 }
-var r = require("./24.js");
+var r = require("./core-js-_to-iobject.js");
 var o = require("./core-js-_object-gopn.js").f;
 var a = {}.toString;
 var s = (typeof window == "undefined" ? "undefined" : n(window)) == "object" && window && Object.getOwnPropertyNames ? Object.getOwnPropertyNames(window) : [];

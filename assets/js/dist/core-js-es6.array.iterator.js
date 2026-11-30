@@ -1,7 +1,7 @@
 var n = require("./58.js");
 var r = require("./core-js-_iter-step.js");
 var o = require("./core-js-_iterators.js");
-var a = require("./24.js");
+var a = require("./core-js-_to-iobject.js");
 module.exports = require("./109.js")(Array, "Array", function (e, t) {
   this._t = a(e);
   this._i = 0;

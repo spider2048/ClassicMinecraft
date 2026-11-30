@@ -1,5 +1,5 @@
 var n = require("./48.js");
-var r = require("./24.js");
+var r = require("./core-js-_to-iobject.js");
 var o = require("./core-js-_object-pie.js").f;
 module.exports = function (e) {
   return function (t) {

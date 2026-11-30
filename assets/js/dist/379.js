@@ -1,2 +1,2 @@
 require("./380.js");
-module.exports = require("./97.js").f("asyncIterator");
+module.exports = require("./core-js-_wks-ext.js").f("asyncIterator");

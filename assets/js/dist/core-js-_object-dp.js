@@ -1,5 +1,5 @@
 var n = require("./4.js");
-var r = require("./138.js");
+var r = require("./core-js-_ie8-dom-define.js");
 var o = require("./core-js-_to-primitive.js");
 var a = Object.defineProperty;
 exports.f = require("./core-js-_descriptors.js") ? Object.defineProperty : function (e, t, i) {

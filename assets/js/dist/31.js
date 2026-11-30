@@ -2,7 +2,7 @@ var n = require("./core-js-_ctx.js");
 var r = require("./core-js-_iobject.js");
 var o = require("./core-js-_to-object.js");
 var a = require("./10.js");
-var s = require("./321.js");
+var s = require("./core-js-_array-species-create.js");
 module.exports = function (e, t) {
   var i = e == 1;
   var c = e == 2;

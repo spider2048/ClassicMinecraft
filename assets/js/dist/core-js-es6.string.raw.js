@@ -1,5 +1,5 @@
 var n = require("./0.js");
-var r = require("./24.js");
+var r = require("./core-js-_to-iobject.js");
 var o = require("./10.js");
 n(n.S, "String", {
   raw: function (e) {
