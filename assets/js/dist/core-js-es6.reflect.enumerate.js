@@ -9,7 +9,7 @@ function o(e) {
     i.push(t);
   }
 }
-require("./152.js")(o, "Object", function () {
+require("./core-js-_iter-create.js")(o, "Object", function () {
   var e;
   var t = this._k;
   do {

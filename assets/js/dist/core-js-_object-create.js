@@ -1,5 +1,5 @@
 var n = require("./core-js-_an-object.js");
-var r = require("./141.js");
+var r = require("./core-js-_object-dps.js");
 var o = require("./core-js-_enum-bug-keys.js");
 var a = require("./core-js-_shared-key.js")("IE_PROTO");
 function s() {}

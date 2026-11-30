@@ -11,7 +11,7 @@ var f = require("./core-js-_string-trim.js").trim;
 var d = n.Number;
 var p = d;
 var m = d.prototype;
-var g = o(require("./50.js")(m)) == "Number";
+var g = o(require("./core-js-_object-create.js")(m)) == "Number";
 var _ = "trim" in String.prototype;
 function v(e) {
   var t = s(e, false);

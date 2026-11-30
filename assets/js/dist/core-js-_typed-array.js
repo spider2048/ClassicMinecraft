@@ -31,7 +31,7 @@ if (require("./core-js-_descriptors.js")) {
   var T = require("./core-js-_is-object.js");
   var A = require("./core-js-_to-object.js");
   var x = require("./core-js-_is-array-iter.js");
-  var S = require("./50.js");
+  var S = require("./core-js-_object-create.js");
   var C = require("./core-js-_object-gpo.js");
   var P = require("./core-js-_object-gopn.js").f;
   var R = require("./core-js-core.get-iterator-method.js");

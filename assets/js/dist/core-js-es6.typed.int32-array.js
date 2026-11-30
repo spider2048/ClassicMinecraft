@@ -1,4 +1,4 @@
-require("./38.js")("Int32", 4, function (e) {
+require("./core-js-_typed-array.js")("Int32", 4, function (e) {
   return function (t, i, n) {
     return e(this, t, i, n);
   };

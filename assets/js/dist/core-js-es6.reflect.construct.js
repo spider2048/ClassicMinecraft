@@ -1,5 +1,5 @@
 var n = require("./core-js-_export.js");
-var r = require("./50.js");
+var r = require("./core-js-_object-create.js");
 var o = require("./core-js-_a-function.js");
 var a = require("./core-js-_an-object.js");
 var s = require("./core-js-_is-object.js");
