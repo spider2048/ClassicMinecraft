@@ -32,6 +32,7 @@ For most people, this repository has little value beyond the historical reverse-
 | --- | --- |
 | `assets/js/dist/` | Webcrack output and evidence-based renamed modules from the original bundle. |
 | `classic-minecraft-decomp.lbdb` | LadybugDB graph of the module dependency trail. See `regraph/README.md`. |
+| `assets/graph-overview.svg` | Graphviz SVG overview of the whole recovered module graph. |
 | `regraph/` | Python/FastMCP graph tooling used to query and maintain the decomp trail. |
 | `.pi/skills/regraph/` | Agent-facing instructions for safe graph access. |
 | `src/src/core/` | Reconstructed TypeScript game slice. |
@@ -82,6 +83,10 @@ The generated bundle is committed under `src/dist/` so the built game can be ser
 - `aabb-3d` is pinned to `0.1.0` with a `setPosition` compatibility patch because noa-engine expects the newer API.
 - `pnpm-workspace.yaml` sets `blockExoticSubdeps: false` to keep the locked exotic dependencies resolvable.
 - If `/game/multiplayer-enabled` cannot be reached, the launcher falls back to single player.
+
+## 🗺️ Graph visual
+
+A Graphviz overview of the recovered module graph is available at [`assets/graph-overview.svg`](assets/graph-overview.svg). It includes all 593 nodes and 2239 edges, with node color showing decompile status and edge style separating `contains` from `depends_on`.
 
 ## 📦 Original static bundle
 
