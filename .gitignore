@@ -1,4 +1,5 @@
 /temp/
+src/node_modules/
 tools/graph/node_modules/
 tools/graph/out/
 .claude/

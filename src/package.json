@@ -1,0 +1,35 @@
+{
+  "name": "vite-project",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "asn1.js": "4.10.1",
+    "babel-polyfill": "6.26.0",
+    "babylonjs": "4.0.3",
+    "browserify-cipher": "1.0.1",
+    "browserify-rsa": "4.0.1",
+    "browserify-sign": "4.0.4",
+    "buffer": "5.7.1",
+    "crypto-browserify": "3.12.0",
+    "es6-promise": "3.3.1",
+    "events": "3.0.0",
+    "howler": "2.0.15",
+    "ms": "2.1.1",
+    "noa-engine": "0.20.3",
+    "process": "0.11.10",
+    "safe-buffer": "5.1.1",
+    "simple-peer": "8.1.0",
+    "stream-browserify": "2.0.2",
+    "util": "0.10.3"
+  }
+}
