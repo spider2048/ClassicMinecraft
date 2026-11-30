@@ -1,5 +1,5 @@
 var e = require("./15.js");
-require("./230.js");
+require("./core-js-shim.js");
 require("./373.js");
 require("./375.js");
 require("./377.js");

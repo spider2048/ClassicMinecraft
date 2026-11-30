@@ -1,4 +1,4 @@
-require("./157.js");
+require("./core-js-es6.regexp.exec.js");
 var n = require("./core-js-_redefine.js");
 var r = require("./core-js-_hide.js");
 var o = require("./core-js-_fails.js");

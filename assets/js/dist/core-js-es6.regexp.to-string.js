@@ -1,4 +1,4 @@
-require("./158.js");
+require("./core-js-es6.regexp.flags.js");
 var n = require("./4.js");
 var r = require("./core-js-_flags.js");
 var o = require("./core-js-_descriptors.js");

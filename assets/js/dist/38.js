@@ -40,7 +40,7 @@ if (require("./core-js-_descriptors.js")) {
   var w = require("./31.js");
   var I = require("./74.js");
   var D = require("./67.js");
-  var L = require("./117.js");
+  var L = require("./core-js-es6.array.iterator.js");
   var F = require("./core-js-_iterators.js");
   var B = require("./77.js");
   var N = require("./59.js");
