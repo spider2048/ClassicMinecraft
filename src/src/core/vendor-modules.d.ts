@@ -171,3 +171,32 @@ declare module 'noa-engine' {
 
 declare const noa: import('noa-engine').Noa
 declare const scene: import('babylonjs').Scene
+
+declare module 'aabb-3d' {
+  interface AabbInstance {
+    base: number[]
+    max: number[]
+    vec: number[]
+    mag: number
+    setPosition?: (position: number[]) => AabbInstance
+    [key: string]: unknown
+  }
+
+  const AABB: {
+    new (position: number[], vec: number[]): AabbInstance
+    (position: number[], vec: number[]): AabbInstance
+    prototype: AabbInstance
+  }
+
+  export default AABB
+}
+
+declare module 'process/browser' {
+  const process: {
+    env: Record<string, string | undefined>
+    browser: boolean
+    nextTick(callback: (...args: unknown[]) => void, ...args: unknown[]): void
+    [key: string]: unknown
+  }
+  export default process
+}

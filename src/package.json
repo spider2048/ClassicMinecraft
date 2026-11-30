@@ -13,6 +13,7 @@
     "vite": "^8.4.0"
   },
   "dependencies": {
+    "aabb-3d": "0.1.0",
     "asn1.js": "4.10.1",
     "babel-polyfill": "6.26.0",
     "babylonjs": "4.0.3",

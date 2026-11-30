@@ -4,10 +4,16 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  aabb-3d: 0.1.0
+
 importers:
 
   .:
     dependencies:
+      aabb-3d:
+        specifier: 0.1.0
+        version: 0.1.0
       asn1.js:
         specifier: 4.10.1
         version: 4.10.1
@@ -299,9 +305,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  aabb-3d@https://codeload.github.com/andyhall/aabb-3d/tar.gz/b928d0a65f64d0014e36231f94f401967a3b49ef:
-    resolution: {gitHosted: true, integrity: sha512-fNse+GsFSEvsXPjvz76kb/SrsiwHnLNaT8A0IfPzs/3xOV5rmrt1qNBeDg3V0xsFtewKnW/VlbBzI/W9NHQdhA==, tarball: https://codeload.github.com/andyhall/aabb-3d/tar.gz/b928d0a65f64d0014e36231f94f401967a3b49ef}
-    version: 0.3.0
+  aabb-3d@0.1.0:
+    resolution: {integrity: sha512-YlFddYOAgQtWC7+LXpEd7Tq9hnE1PRQVvaafWe/UbTh2GLEcAekw3B4zT9jKM4kDLkbsnjXmGYmIxszo+Smipw==}
 
   asn1.js@4.10.1:
     resolution: {integrity: sha512-p32cOF5q0Zqs9uBiONKYLm6BClCoBCM5O9JfeUSlnQLBTxYdTK+pW+nXflm8UkKd2UYlEbYz5qEi0JuZR9ckSw==}
@@ -498,8 +503,8 @@ packages:
     resolution: {integrity: sha512-sTSfBjoXBp89JvIKIefqw7U2CCebsc74kiY6awiGogKtoSGbgjYE/G/+l9sF3MWFPNc9IcoOC4ODfKHfxFmp0g==}
     engines: {node: '>= 0.4'}
 
-  gl-matrix@3.4.4:
-    resolution: {integrity: sha512-latSnyDNt/8zYUB6VIJ6PCh2jBjJX6gnDsoCZ7LyW7GkqrD51EWwa9qCoGixj8YqBtETQK/xY7OmpTF8xz1DdQ==}
+  gl-matrix@2.8.1:
+    resolution: {integrity: sha512-0YCjVpE3pS5XWlN3J4X7AiAx65+nqAI54LndtVFnQZB6G/FVLkZH8y8V6R3cIoOQR4pUdfwQGd1iwyoXHJ4Qfw==}
 
   gl-vec3@1.2.0:
     resolution: {integrity: sha512-ynW7j5ZshRTHXG5UPC5u6G52cBCNx53LbNlq2HQ1bAosZbO4wOCEBufXS7KGiKL1slMgy4j/77Ikt+vMznouLg==}
@@ -977,9 +982,9 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  aabb-3d@https://codeload.github.com/andyhall/aabb-3d/tar.gz/b928d0a65f64d0014e36231f94f401967a3b49ef:
+  aabb-3d@0.1.0:
     dependencies:
-      gl-matrix: 3.4.4
+      gl-matrix: 2.8.1
 
   asn1.js@4.10.1:
     dependencies:
@@ -1238,7 +1243,7 @@ snapshots:
       dunder-proto: 1.0.1
       es-object-atoms: 1.1.2
 
-  gl-matrix@3.4.4: {}
+  gl-matrix@2.8.1: {}
 
   gl-vec3@1.2.0: {}
 
@@ -1386,7 +1391,7 @@ snapshots:
 
   noa-engine@0.20.3:
     dependencies:
-      aabb-3d: https://codeload.github.com/andyhall/aabb-3d/tar.gz/b928d0a65f64d0014e36231f94f401967a3b49ef
+      aabb-3d: 0.1.0
       box-intersect: 1.0.2
       ent-comp: 0.4.1
       extend: 3.0.2
@@ -1606,7 +1611,7 @@ snapshots:
 
   voxel-physics-engine@0.7.7:
     dependencies:
-      aabb-3d: https://codeload.github.com/andyhall/aabb-3d/tar.gz/b928d0a65f64d0014e36231f94f401967a3b49ef
+      aabb-3d: 0.1.0
       extend: 3.0.2
       gl-vec3: 1.2.0
       voxel-aabb-sweep: 0.5.0

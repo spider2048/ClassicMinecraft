@@ -746,6 +746,33 @@ class Game {
       this.soundPlayer.soundOn = settings.sound
 
       const engine = createNoa(engineOptions)
+      engine.settings = settings
+      const entities = engine.entities as typeof engine.entities & {
+        hasPhysics?: (id: number) => boolean
+        getPhysicsBody?: (id: number) => { aabb?: { setPosition(position: number[]): unknown } } | null
+      }
+      if (entities.setPhysicsInterpolation === undefined) {
+        entities.setPhysicsInterpolation = function (): void {}
+      }
+      if (entities.setPosition === undefined) {
+        entities.setPosition = function (id: number, pos: number[] | number, y = 0, z = 0): void {
+          const position = typeof pos === 'number' ? [pos, y, z] : pos
+          const data = entities.getPositionData(id) as unknown as {
+            position: number[]
+            renderPosition: number[]
+            width: number
+            setPosition(x: number, y: number, z: number): void
+          }
+          data.setPosition(position[0], position[1], position[2])
+          data.renderPosition[0] = position[0]
+          data.renderPosition[1] = position[1]
+          data.renderPosition[2] = position[2]
+          if (entities.hasPhysics?.(id) === true) {
+            const body = entities.getPhysicsBody?.(id)
+            body?.aabb?.setPosition([position[0] - data.width / 2, position[1], position[2] - data.width / 2])
+          }
+        }
+      }
       engine.setPaused(true)
       engine.worldSize = worldSize
       engine.worldHeight = 64

@@ -1,3 +1,5 @@
 allowBuilds:
   core-js: true
-blockExoticSubdeps: false
+
+overrides:
+  aabb-3d: 0.1.0
