@@ -1,4 +1,4 @@
-var n = require("./498.js");
+var n = require("./howler.js");
 var r = n.Howl;
 n.Howler;
 module.exports = function () {

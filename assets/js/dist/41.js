@@ -1,1 +1,1 @@
-module.exports = require("./394.js").Promise;
+module.exports = require("./es6-promise.js").Promise;

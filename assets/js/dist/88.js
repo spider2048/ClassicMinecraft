@@ -1,5 +1,5 @@
 var n = require("./185.js");
-var r = require("./446.js");
+var r = require("./is-buffer.js");
 var o = typeof Float64Array != "undefined";
 function a(e, t) {
   return e[0] - t[0];
