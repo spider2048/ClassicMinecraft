@@ -749,7 +749,27 @@ class Game {
       engine.settings = settings
       const entities = engine.entities as typeof engine.entities & {
         hasPhysics?: (id: number) => boolean
-        getPhysicsBody?: (id: number) => { aabb?: { setPosition(position: number[]): unknown } } | null
+        getPhysicsBody?: (id: number) => {
+          aabb?: { setPosition(position: number[]): unknown }
+          gravityMultiplier?: number
+        } | null
+        getMovement?: (id: number) => {
+          airJumps: number
+          jumpImpulse: number
+          jumpForce: number
+          maxSpeed: number
+        } | null
+      }
+      const playerMovement = entities.getMovement?.(engine.playerEntity)
+      if (playerMovement !== null && playerMovement !== undefined) {
+        playerMovement.airJumps = 0
+        playerMovement.jumpImpulse = 11
+        playerMovement.jumpForce = 6.5
+        playerMovement.maxSpeed = 6
+      }
+      const playerBody = entities.getPhysicsBody?.(engine.playerEntity)
+      if (playerBody !== null && playerBody !== undefined) {
+        playerBody.gravityMultiplier = 4.2
       }
       if (entities.setPhysicsInterpolation === undefined) {
         entities.setPhysicsInterpolation = function (): void {}
