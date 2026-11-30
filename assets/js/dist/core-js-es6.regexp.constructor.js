@@ -44,4 +44,4 @@ if (require("./core-js-_descriptors.js") && (!p || require("./core-js-_fails.js"
   u.prototype = h;
   require("./core-js-_redefine.js")(n, "RegExp", u);
 }
-require("./59.js")("RegExp");
+require("./core-js-_set-species.js")("RegExp");

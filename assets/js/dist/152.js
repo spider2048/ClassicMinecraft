@@ -1,6 +1,6 @@
 var n = require("./50.js");
 var r = require("./core-js-_property-desc.js");
-var o = require("./56.js");
+var o = require("./core-js-_set-to-string-tag.js");
 var a = {};
 require("./core-js-_hide.js")(a, require("./core-js-_wks.js")("iterator"), function () {
   return this;

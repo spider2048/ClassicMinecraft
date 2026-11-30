@@ -4,7 +4,7 @@ var o;
 var a = require("./core-js-_ctx.js");
 var s = require("./core-js-_invoke.js");
 var c = require("./core-js-_html.js");
-var u = require("./95.js");
+var u = require("./core-js-_dom-create.js");
 var l = require("./core-js-_global.js");
 var h = l.process;
 var f = l.setImmediate;

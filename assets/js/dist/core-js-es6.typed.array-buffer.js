@@ -1,7 +1,7 @@
 var n = require("./core-js-_export.js");
 var r = require("./core-js-_typed.js");
 var o = require("./121.js");
-var a = require("./4.js");
+var a = require("./core-js-_an-object.js");
 var s = require("./core-js-_to-absolute-index.js");
 var c = require("./core-js-_to-length.js");
 var u = require("./core-js-_is-object.js");
@@ -34,4 +34,4 @@ n(n.P + n.U + n.F * require("./core-js-_fails.js")(function () {
     return o;
   }
 });
-require("./59.js")("ArrayBuffer");
+require("./core-js-_set-species.js")("ArrayBuffer");

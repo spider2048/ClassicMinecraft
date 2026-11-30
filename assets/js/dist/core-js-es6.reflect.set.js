@@ -4,7 +4,7 @@ var o = require("./core-js-_object-gpo.js");
 var a = require("./core-js-_has.js");
 var s = require("./core-js-_export.js");
 var c = require("./core-js-_property-desc.js");
-var u = require("./4.js");
+var u = require("./core-js-_an-object.js");
 var l = require("./core-js-_is-object.js");
 s(s.S, "Reflect", {
   set: function e(t, i, s) {

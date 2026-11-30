@@ -1,5 +1,5 @@
 var n = require("./core-js-_export.js");
-var r = require("./31.js")(5);
+var r = require("./core-js-_array-methods.js")(5);
 var o = true;
 if ("find" in []) {
   Array(1).find(function () {
@@ -11,4 +11,4 @@ n(n.P + n.F * o, "Array", {
     return r(this, e, arguments.length > 1 ? arguments[1] : undefined);
   }
 });
-require("./58.js")("find");
+require("./core-js-_add-to-unscopables.js")("find");

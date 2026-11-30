@@ -1,5 +1,5 @@
 var n = require("./core-js-_export.js");
-var r = require("./4.js");
+var r = require("./core-js-_an-object.js");
 function o(e) {
   this._t = r(e);
   this._i = 0;

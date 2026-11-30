@@ -1,12 +1,12 @@
 var n;
-var r = require("./31.js")(0);
+var r = require("./core-js-_array-methods.js")(0);
 var o = require("./core-js-_redefine.js");
 var a = require("./core-js-_meta.js");
 var s = require("./143.js");
 var c = require("./163.js");
 var u = require("./core-js-_is-object.js");
 var l = require("./core-js-_fails.js");
-var h = require("./62.js");
+var h = require("./core-js-_validate-collection.js");
 var f = a.getWeak;
 var d = Object.isExtensible;
 var p = c.ufstore;

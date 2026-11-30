@@ -1,5 +1,5 @@
 var n = require("./core-js-_export.js");
-var r = require("./4.js");
+var r = require("./core-js-_an-object.js");
 var o = Object.preventExtensions;
 n(n.S, "Reflect", {
   preventExtensions: function (e) {

@@ -1,4 +1,4 @@
-var n = require("./4.js");
+var n = require("./core-js-_an-object.js");
 var r = require("./core-js-_ie8-dom-define.js");
 var o = require("./core-js-_to-primitive.js");
 var a = Object.defineProperty;

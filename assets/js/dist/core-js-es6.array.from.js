@@ -5,8 +5,8 @@ var a = require("./153.js");
 var s = require("./core-js-_is-array-iter.js");
 var c = require("./core-js-_to-length.js");
 var u = require("./core-js-_create-property.js");
-var l = require("./115.js");
-r(r.S + r.F * !require("./77.js")(function (e) {
+var l = require("./core-js-core.get-iterator-method.js");
+r(r.S + r.F * !require("./core-js-_iter-detect.js")(function (e) {
   Array.from(e);
 }), "Array", {
   from: function (e) {

@@ -1,7 +1,7 @@
 var n = require("./core-js-_is-regexp.js");
-var r = require("./4.js");
+var r = require("./core-js-_an-object.js");
 var o = require("./67.js");
-var a = require("./119.js");
+var a = require("./core-js-_advance-string-index.js");
 var s = require("./core-js-_to-length.js");
 var c = require("./core-js-_regexp-exec-abstract.js");
 var u = require("./core-js-_regexp-exec.js");
@@ -12,7 +12,7 @@ var f = !!function () {
     return new RegExp("x", "y");
   } catch (e) {}
 }();
-require("./80.js")("split", 2, function (e, t, i, d) {
+require("./core-js-_fix-re-wks.js")("split", 2, function (e, t, i, d) {
   var p = i;
   if ("abbc".split(/(b)*/)[1] == "c" || "test".split(/(?:)/, -1).length != 4 || "ab".split(/(?:ab)*/).length != 2 || ".".split(/(.?)(.?)/).length != 4 || ".".split(/()()/).length > 1 || "".split(/.?/).length) {
     p = function (e, t) {

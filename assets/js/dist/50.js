@@ -1,11 +1,11 @@
-var n = require("./4.js");
+var n = require("./core-js-_an-object.js");
 var r = require("./141.js");
 var o = require("./core-js-_enum-bug-keys.js");
 var a = require("./core-js-_shared-key.js")("IE_PROTO");
 function s() {}
 function c() {
   var e;
-  var t = require("./95.js")("iframe");
+  var t = require("./core-js-_dom-create.js")("iframe");
   var n = o.length;
   t.style.display = "none";
   require("./core-js-_html.js").appendChild(t);

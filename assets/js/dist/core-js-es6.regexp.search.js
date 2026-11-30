@@ -1,7 +1,7 @@
-var n = require("./4.js");
+var n = require("./core-js-_an-object.js");
 var r = require("./core-js-_same-value.js");
 var o = require("./core-js-_regexp-exec-abstract.js");
-require("./80.js")("search", 1, function (e, t, i, a) {
+require("./core-js-_fix-re-wks.js")("search", 1, function (e, t, i, a) {
   return [function (i) {
     var n = e(this);
     var r = i == null ? undefined : i[t];

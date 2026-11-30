@@ -244,8 +244,8 @@ if (!w) {
 h(h.G + h.W + h.F * !w, {
   Promise: P
 });
-require("./56.js")(P, "Promise");
-require("./59.js")("Promise");
+require("./core-js-_set-to-string-tag.js")(P, "Promise");
+require("./core-js-_set-species.js")("Promise");
 a = require("./core-js-_core.js").Promise;
 h(h.S + h.F * !w, "Promise", {
   reject: function (e) {
@@ -259,7 +259,7 @@ h(h.S + h.F * (s || !w), "Promise", {
     return T(s && this === a ? P : this, e);
   }
 });
-h(h.S + h.F * (!w || !require("./77.js")(function (e) {
+h(h.S + h.F * (!w || !require("./core-js-_iter-detect.js")(function (e) {
   P.all(e).catch(M);
 })), "Promise", {
   all: function (e) {

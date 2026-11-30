@@ -1,6 +1,6 @@
 var n = require("./core-js-_export.js");
 var r = require("./core-js-_a-function.js");
-var o = require("./4.js");
+var o = require("./core-js-_an-object.js");
 var a = (require("./core-js-_global.js").Reflect || {}).apply;
 var s = Function.apply;
 n(n.S + n.F * !require("./core-js-_fails.js")(function () {

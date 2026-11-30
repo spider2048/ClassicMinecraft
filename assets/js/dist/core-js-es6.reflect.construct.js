@@ -1,10 +1,10 @@
 var n = require("./core-js-_export.js");
 var r = require("./50.js");
 var o = require("./core-js-_a-function.js");
-var a = require("./4.js");
+var a = require("./core-js-_an-object.js");
 var s = require("./core-js-_is-object.js");
 var c = require("./core-js-_fails.js");
-var u = require("./145.js");
+var u = require("./core-js-_bind.js");
 var l = (require("./core-js-_global.js").Reflect || {}).construct;
 var h = c(function () {
   function e() {}

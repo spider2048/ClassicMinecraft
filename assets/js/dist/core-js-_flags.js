@@ -1,4 +1,4 @@
-var n = require("./4.js");
+var n = require("./core-js-_an-object.js");
 module.exports = function () {
   var e = n(this);
   var t = "";

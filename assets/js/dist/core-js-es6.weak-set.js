@@ -1,5 +1,5 @@
 var n = require("./163.js");
-var r = require("./62.js");
+var r = require("./core-js-_validate-collection.js");
 require("./83.js")("WeakSet", function (e) {
   return function () {
     return e(this, arguments.length > 0 ? arguments[0] : undefined);

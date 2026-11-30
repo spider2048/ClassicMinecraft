@@ -1,5 +1,5 @@
 var n = require("./core-js-_global.js").parseInt;
-var r = require("./76.js").trim;
+var r = require("./core-js-_string-trim.js").trim;
 var o = require("./core-js-_string-ws.js");
 var a = /^[-+]?0[xX]/;
 module.exports = n(o + "08") !== 8 || n(o + "0x16") !== 22 ? function (e, t) {

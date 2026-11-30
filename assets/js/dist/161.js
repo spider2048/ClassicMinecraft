@@ -1,4 +1,4 @@
-var n = require("./4.js");
+var n = require("./core-js-_an-object.js");
 var r = require("./core-js-_is-object.js");
 var o = require("./core-js-_new-promise-capability.js");
 module.exports = function (e, t) {

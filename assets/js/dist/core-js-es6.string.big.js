@@ -1,4 +1,4 @@
-require("./21.js")("big", function (e) {
+require("./core-js-_string-html.js")("big", function (e) {
   return function () {
     return e(this, "big", "", "");
   };

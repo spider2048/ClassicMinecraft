@@ -1,9 +1,9 @@
 var n = require("./core-js-_ctx.js");
 var r = require("./153.js");
 var o = require("./core-js-_is-array-iter.js");
-var a = require("./4.js");
+var a = require("./core-js-_an-object.js");
 var s = require("./core-js-_to-length.js");
-var c = require("./115.js");
+var c = require("./core-js-core.get-iterator-method.js");
 var u = {};
 var l = {};
 (exports = module.exports = function (e, t, i, h, f) {

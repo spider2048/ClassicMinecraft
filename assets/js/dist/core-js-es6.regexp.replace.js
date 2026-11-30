@@ -1,15 +1,15 @@
-var n = require("./4.js");
+var n = require("./core-js-_an-object.js");
 var r = require("./core-js-_to-object.js");
 var o = require("./core-js-_to-length.js");
 var a = require("./core-js-_to-integer.js");
-var s = require("./119.js");
+var s = require("./core-js-_advance-string-index.js");
 var c = require("./core-js-_regexp-exec-abstract.js");
 var u = Math.max;
 var l = Math.min;
 var h = Math.floor;
 var f = /\$([$&`']|\d\d?|<[^>]*>)/g;
 var d = /\$([$&`']|\d\d?)/g;
-require("./80.js")("replace", 2, function (e, t, i, p) {
+require("./core-js-_fix-re-wks.js")("replace", 2, function (e, t, i, p) {
   return [function (n, r) {
     var o = e(this);
     var a = n == null ? undefined : n[t];

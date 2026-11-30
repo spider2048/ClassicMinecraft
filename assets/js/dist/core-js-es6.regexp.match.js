@@ -1,8 +1,8 @@
-var n = require("./4.js");
+var n = require("./core-js-_an-object.js");
 var r = require("./core-js-_to-length.js");
-var o = require("./119.js");
+var o = require("./core-js-_advance-string-index.js");
 var a = require("./core-js-_regexp-exec-abstract.js");
-require("./80.js")("match", 1, function (e, t, i, s) {
+require("./core-js-_fix-re-wks.js")("match", 1, function (e, t, i, s) {
   return [function (i) {
     var n = e(this);
     var r = i == null ? undefined : i[t];

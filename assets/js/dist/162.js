@@ -6,10 +6,10 @@ var s = require("./core-js-_an-instance.js");
 var c = require("./81.js");
 var u = require("./109.js");
 var l = require("./core-js-_iter-step.js");
-var h = require("./59.js");
+var h = require("./core-js-_set-species.js");
 var f = require("./core-js-_descriptors.js");
 var d = require("./core-js-_meta.js").fastKey;
-var p = require("./62.js");
+var p = require("./core-js-_validate-collection.js");
 var m = f ? "_s" : "size";
 function g(e, t) {
   var i;

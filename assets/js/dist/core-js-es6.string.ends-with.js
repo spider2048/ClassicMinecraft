@@ -2,7 +2,7 @@ var n = require("./core-js-_export.js");
 var r = require("./core-js-_to-length.js");
 var o = require("./core-js-_string-context.js");
 var a = "".endsWith;
-n(n.P + n.F * require("./112.js")("endsWith"), "String", {
+n(n.P + n.F * require("./core-js-_fails-is-regexp.js")("endsWith"), "String", {
   endsWith: function (e) {
     var t = o(this, e, "endsWith");
     var i = arguments.length > 1 ? arguments[1] : undefined;

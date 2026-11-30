@@ -1,5 +1,5 @@
 var n = require("./core-js-_is-object.js");
-var r = require("./4.js");
+var r = require("./core-js-_an-object.js");
 function o(e, t) {
   r(e);
   if (!n(t) && t !== null) {
