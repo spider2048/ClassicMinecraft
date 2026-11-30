@@ -1,4 +1,4 @@
-var n = require("./1.js");
+var n = require("./inherits.js");
 var r = require("./196.js");
 var o = require("./2.js").Buffer;
 var a = new Array(16);

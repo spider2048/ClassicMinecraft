@@ -3,7 +3,7 @@ var n = require("./42.js").EventEmitter;
 function r() {
   n.call(this);
 }
-require("./1.js")(r, n);
+require("./inherits.js")(r, n);
 r.Readable = require("./85.js");
 r.Writable = require("./514.js");
 r.Duplex = require("./515.js");

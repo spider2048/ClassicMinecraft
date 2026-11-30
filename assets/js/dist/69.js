@@ -1,4 +1,4 @@
-var n = require("./1.js");
+var n = require("./inherits.js");
 var r = require("./127.js");
 var o = require("./129.js");
 var a = require("./130.js");

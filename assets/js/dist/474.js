@@ -1,6 +1,6 @@
 var n = require("./32.js");
 var r = require("./87.js");
-var o = require("./16.js");
+var o = require("./gl-matrix-vec3.js");
 var a = require("./475.js");
 module.exports = function (e, t) {
   return new c(e, t);

@@ -1,6 +1,6 @@
 var e = require("./15.js");
 var i = require("./41.js");
-var n = require("./122.js")(module);
+var n = require("./webpack-module-polyfill.js")(module);
 var r;
 var o;
 var a;

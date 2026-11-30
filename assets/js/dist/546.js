@@ -1,5 +1,5 @@
 var t = require("./9.js").Buffer;
-var n = require("./11.js");
+var n = require("./bn.js");
 var r = new (require("./212.js"))();
 var o = new n(24);
 var a = new n(11);

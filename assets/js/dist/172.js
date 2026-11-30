@@ -1,5 +1,5 @@
 module.exports = a;
-var n = require("./54.js");
+var n = require("./stream-duplex.js");
 var r = require("./68.js");
 function o(e, t) {
   var i = this._transformState;
@@ -70,7 +70,7 @@ function c(e, t, i) {
   }
   return e.push(null);
 }
-r.inherits = require("./1.js");
+r.inherits = require("./inherits.js");
 r.inherits(a, n);
 a.prototype.push = function (e, t) {
   this._transformState.needTransform = false;

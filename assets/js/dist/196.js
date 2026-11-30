@@ -8,7 +8,7 @@ function o(e) {
   this._length = [0, 0, 0, 0];
   this._finalized = false;
 }
-require("./1.js")(o, r);
+require("./inherits.js")(o, r);
 o.prototype._transform = function (e, t, i) {
   var n = null;
   try {

@@ -1,4 +1,4 @@
-var n = require("./72.js");
+var n = require("./asn1-api.js");
 exports.certificate = require("./581.js");
 var r = n.define("RSAPrivateKey", function () {
   this.seq().obj(this.key("version").int(), this.key("modulus").int(), this.key("publicExponent").int(), this.key("privateExponent").int(), this.key("prime1").int(), this.key("prime2").int(), this.key("exponent1").int(), this.key("exponent2").int(), this.key("coefficient").int());

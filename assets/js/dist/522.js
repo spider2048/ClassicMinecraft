@@ -1,4 +1,4 @@
-var n = require("./1.js");
+var n = require("./inherits.js");
 var r = require("./2.js").Buffer;
 var o = require("./44.js");
 var a = r.alloc(128);

@@ -1,8 +1,8 @@
 var t = require("./9.js").Buffer;
 var n = require("./199.js");
 var r = require("./134.js");
-var o = require("./17.js").ec;
-var a = require("./11.js");
+var o = require("./elliptic.js").ec;
+var a = require("./bn.js");
 var s = require("./92.js");
 var c = require("./222.js");
 function u(e, i, r, o) {

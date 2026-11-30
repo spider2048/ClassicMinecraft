@@ -1,4 +1,4 @@
-var n = require("./1.js");
+var n = require("./inherits.js");
 var r = require("./198.js");
 var o = require("./63.js");
 var a = require("./2.js").Buffer;

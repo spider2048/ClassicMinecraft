@@ -1,4 +1,4 @@
-var n = require("./72.js");
+var n = require("./asn1-api.js");
 var r = n.define("Time", function () {
   this.choice({
     utcTime: this.utctime(),

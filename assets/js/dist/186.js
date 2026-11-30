@@ -406,7 +406,7 @@ exports.log = function () {
   var i;
   console.log("%s - %s", (e = new Date(), i = [C(e.getHours()), C(e.getMinutes()), C(e.getSeconds())].join(":"), [e.getDate(), P[e.getMonth()], i].join(" ")), exports.format.apply(exports, arguments));
 };
-exports.inherits = require("./1.js");
+exports.inherits = require("./inherits.js");
 exports._extend = function (e, t) {
   if (!t || !E(t)) {
     return e;

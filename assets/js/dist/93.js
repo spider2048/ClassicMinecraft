@@ -28,7 +28,7 @@ function o(e) {
 module.exports = f;
 var a = require("./400.js")("simple-peer");
 var s = require("./403.js");
-var c = require("./1.js");
+var c = require("./inherits.js");
 var u = require("./53.js");
 var l = require("./85.js");
 var h = 5000;

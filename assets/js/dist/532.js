@@ -13,7 +13,7 @@ function l(e, t, i) {
   this._mode = e;
   this._autopadding = true;
 }
-require("./1.js")(l, s);
+require("./inherits.js")(l, s);
 l.prototype._update = function (e) {
   var t;
   var i;

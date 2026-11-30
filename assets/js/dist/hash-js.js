@@ -1,0 +1,12 @@
+var n = exports;
+n.utils = require("./hash-js-utils.js");
+n.common = require("./hash-js-common.js");
+n.sha = require("./hash-js-sha.js");
+n.ripemd = require("./hash-js-ripemd160.js");
+n.hmac = require("./hash-js-hmac.js");
+n.sha1 = n.sha.sha1;
+n.sha256 = n.sha.sha256;
+n.sha224 = n.sha.sha224;
+n.sha384 = n.sha.sha384;
+n.sha512 = n.sha.sha512;
+n.ripemd160 = n.ripemd.ripemd160;

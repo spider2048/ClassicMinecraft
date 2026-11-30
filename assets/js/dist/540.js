@@ -42,7 +42,7 @@ function f(e, t, i) {
     return new l(s.module, t, i);
   }
 }
-require("./1.js")(l, s);
+require("./inherits.js")(l, s);
 l.prototype._update = function (e) {
   var t;
   var i;

@@ -1,5 +1,5 @@
 module.exports = r;
-var n = require("./16.js");
+var n = require("./gl-matrix-vec3.js");
 function r(e, t) {
   if (!(this instanceof r)) {
     return new r(e, t);

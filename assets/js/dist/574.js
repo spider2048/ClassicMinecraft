@@ -1,4 +1,4 @@
-var n = require("./1.js");
+var n = require("./inherits.js");
 function r(e) {
   this._reporterState = {
     obj: null,

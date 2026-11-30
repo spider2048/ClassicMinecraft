@@ -1,4 +1,4 @@
-var n = require("./16.js");
+var n = require("./gl-matrix-vec3.js");
 module.exports = function (e) {
   return {
     name: "followsEntity",

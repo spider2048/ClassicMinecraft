@@ -10,7 +10,7 @@ function a(e, t, i, a) {
   this._decrypt = a;
   this._mode = e;
 }
-require("./1.js")(a, o);
+require("./inherits.js")(a, o);
 a.prototype._update = function (e) {
   return this._mode.encrypt(this, e, this._decrypt);
 };

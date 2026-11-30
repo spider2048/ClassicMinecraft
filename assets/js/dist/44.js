@@ -16,7 +16,7 @@ function a(e) {
   this._decoder = null;
   this._encoding = null;
 }
-require("./1.js")(a, r);
+require("./inherits.js")(a, r);
 a.prototype.update = function (e, t, i) {
   if (typeof e == "string") {
     e = n.from(e, t);

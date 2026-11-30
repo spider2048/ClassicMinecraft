@@ -1,5 +1,5 @@
-var n = require("./11.js");
-var r = require("./213.js");
+var n = require("./bn.js");
+var r = require("./brorand.js");
 function o(e) {
   this.rand = e || new r.Rand();
 }

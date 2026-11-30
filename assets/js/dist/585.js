@@ -1,6 +1,6 @@
 var t = require("./9.js").Buffer;
-var n = require("./17.js");
-var r = require("./11.js");
+var n = require("./elliptic.js");
+var r = require("./bn.js");
 module.exports = function (e) {
   return new a(e);
 };

@@ -1,1 +1,1 @@
-module.exports = require("./54.js");
+module.exports = require("./stream-duplex.js");
