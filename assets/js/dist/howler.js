@@ -1,4 +1,4 @@
-var i = require("./41.js");
+var i = require("./es6-promise-alias.js");
 var n = require("./core-js-global.js");
 var r;
 function o(e) {

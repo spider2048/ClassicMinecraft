@@ -1,4 +1,4 @@
-var t = require("./41.js");
+var t = require("./es6-promise-alias.js");
 var n = require("./buffer-browser.js").Buffer;
 function r(e, i, n, r, o, a, s) {
   try {

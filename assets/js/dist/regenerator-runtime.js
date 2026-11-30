@@ -1,5 +1,5 @@
 var e = require("./webpack-module-polyfill.js")(module);
-var t = require("./41.js");
+var t = require("./es6-promise-alias.js");
 function i(e) {
   return (i = typeof Symbol == "function" && typeof Symbol.iterator == "symbol" ? function (e) {
     return typeof e;

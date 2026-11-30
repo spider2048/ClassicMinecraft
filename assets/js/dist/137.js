@@ -1,4 +1,4 @@
-var e = require("./41.js");
+var e = require("./es6-promise-alias.js");
 var n = require("./93.js");
 var r = n;
 var o = require("./55.js");

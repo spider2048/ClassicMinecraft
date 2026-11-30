@@ -1,7 +1,7 @@
 var n = require("./core-js-_export.js");
-var r = require("./167.js")(false);
+var r = require("./core-js-_object-to-array.js")(true);
 n(n.S, "Object", {
-  values: function (e) {
+  entries: function (e) {
     return r(e);
   }
 });

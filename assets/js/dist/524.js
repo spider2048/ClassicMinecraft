@@ -1,5 +1,5 @@
 var t = require("./core-js-global.js");
-var n = require("./41.js");
+var n = require("./es6-promise-alias.js");
 var r = require("./process-browser.js");
 var o;
 var a = require("./203.js");

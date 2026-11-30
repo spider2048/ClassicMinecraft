@@ -1,4 +1,4 @@
-var e = require("./41.js");
+var e = require("./es6-promise-alias.js");
 function n(t, i, n, r, o, a, s) {
   try {
     var c = t[a](s);
