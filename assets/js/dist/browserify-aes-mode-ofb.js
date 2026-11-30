@@ -1,5 +1,5 @@
 var e = require("./buffer-browser.js").Buffer;
-var n = require("./70.js");
+var n = require("./buffer-xor.js");
 function r(e) {
   e._prev = e._cipher.encryptBlock(e._prev);
   return e._prev;

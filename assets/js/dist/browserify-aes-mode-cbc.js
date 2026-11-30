@@ -1,4 +1,4 @@
-var n = require("./70.js");
+var n = require("./buffer-xor.js");
 exports.encrypt = function (e, t) {
   var i = n(t, e._prev);
   e._prev = e._cipher.encryptBlock(i);

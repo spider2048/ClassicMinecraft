@@ -1,5 +1,5 @@
 var n = require("./inherits.js");
-var r = require("./196.js");
+var r = require("./hash-base.js");
 var o = require("./safe-buffer.js").Buffer;
 var a = new Array(16);
 function s() {

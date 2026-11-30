@@ -1,8 +1,8 @@
 var n = require("./browserify-des.js");
-var r = require("./132.js");
-var o = require("./133.js");
+var r = require("./browserify-aes-browser.js");
+var o = require("./browserify-aes-modes.js");
 var a = require("./browserify-des-modes.js");
-var s = require("./90.js");
+var s = require("./evp_bytestokey.js");
 function c(e, t, i) {
   e = e.toLowerCase();
   if (o[e]) {

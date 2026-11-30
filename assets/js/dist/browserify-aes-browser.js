@@ -1,6 +1,6 @@
-var n = require("./532.js");
-var r = require("./540.js");
-var o = require("./208.js");
+var n = require("./browserify-aes-encrypter.js");
+var r = require("./browserify-aes-decrypter.js");
+var o = require("./browserify-aes-modes-list.js");
 exports.createCipher = exports.Cipher = n.createCipher;
 exports.createCipheriv = exports.Cipheriv = n.createCipheriv;
 exports.createDecipher = exports.Decipher = r.createDecipher;

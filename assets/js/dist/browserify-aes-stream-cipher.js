@@ -1,6 +1,6 @@
-var n = require("./89.js");
+var n = require("./browserify-aes-aes.js");
 var r = require("./safe-buffer.js").Buffer;
-var o = require("./44.js");
+var o = require("./cipher-base.js");
 function a(e, t, i, a) {
   o.call(this);
   this._cipher = new n.AES(t);

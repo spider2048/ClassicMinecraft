@@ -1,5 +1,5 @@
 var n = require("./safe-buffer.js").Buffer;
-var r = require("./70.js");
+var r = require("./buffer-xor.js");
 function o(e, t, i) {
   var o = t.length;
   var a = r(t, e._cache);

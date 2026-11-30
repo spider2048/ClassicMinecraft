@@ -2,8 +2,8 @@ var t = require("./buffer-browser.js").Buffer;
 var n = /Proc-Type: 4,ENCRYPTED[\n\r]+DEK-Info: AES-((?:128)|(?:192)|(?:256))-CBC,([0-9A-H]+)[\n\r]+([0-9A-z\n\r\+\/\=]+)[\n\r]+/m;
 var r = /^-----BEGIN ((?:.* KEY)|CERTIFICATE)-----/m;
 var o = /^-----BEGIN ((?:.* KEY)|CERTIFICATE)-----([0-9A-z\n\r\+\/\=]+)-----END \1-----$/m;
-var a = require("./90.js");
-var s = require("./132.js");
+var a = require("./evp_bytestokey.js");
+var s = require("./browserify-aes-browser.js");
 module.exports = function (e, i) {
   var c;
   var u = e.toString();

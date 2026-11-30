@@ -1,6 +1,6 @@
-var n = require("./70.js");
+var n = require("./buffer-xor.js");
 var r = require("./safe-buffer.js").Buffer;
-var o = require("./207.js");
+var o = require("./browserify-aes-incr32.js");
 function a(e) {
   var t = e._cipher.encryptBlockRaw(e._prev);
   o(e._prev);

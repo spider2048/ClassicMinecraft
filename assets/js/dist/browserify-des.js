@@ -1,4 +1,4 @@
-var n = require("./44.js");
+var n = require("./cipher-base.js");
 var r = require("./des.js");
 var o = require("./inherits.js");
 var a = require("./safe-buffer.js").Buffer;

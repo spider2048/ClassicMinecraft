@@ -1,6 +1,6 @@
 var n = require("./inherits.js");
 var r = require("./522.js");
-var o = require("./44.js");
+var o = require("./cipher-base.js");
 var a = require("./safe-buffer.js").Buffer;
 var s = require("./200.js");
 var c = require("./129.js");

@@ -1,5 +1,5 @@
 var n = require("./safe-buffer.js").Buffer;
-var r = require("./127.js");
+var r = require("./create-hash-md5.js");
 module.exports = function (e, t, i, o) {
   if (!n.isBuffer(e)) {
     e = n.from(e, "binary");

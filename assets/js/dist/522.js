@@ -1,6 +1,6 @@
 var n = require("./inherits.js");
 var r = require("./safe-buffer.js").Buffer;
-var o = require("./44.js");
+var o = require("./cipher-base.js");
 var a = r.alloc(128);
 var s = 64;
 function c(e, t) {
