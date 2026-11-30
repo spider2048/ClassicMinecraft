@@ -1,11 +1,11 @@
-var t = require("./15.js");
+var t = require("./core-js-global.js");
 var n = require("./41.js");
-var r = require("./27.js");
+var r = require("./process-browser.js");
 var o;
 var a = require("./203.js");
 var s = require("./204.js");
 var c = require("./205.js");
-var u = require("./2.js").Buffer;
+var u = require("./safe-buffer.js").Buffer;
 var l = t.crypto && t.crypto.subtle;
 var h = {
   sha: "SHA-1",

@@ -1,6 +1,6 @@
 var n = require("./inherits.js");
 var r = require("./196.js");
-var o = require("./2.js").Buffer;
+var o = require("./safe-buffer.js").Buffer;
 var a = new Array(16);
 function s() {
   r.call(this, 64);

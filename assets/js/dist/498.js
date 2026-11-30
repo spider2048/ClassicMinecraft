@@ -1,5 +1,5 @@
 var i = require("./41.js");
-var n = require("./15.js");
+var n = require("./core-js-global.js");
 var r;
 function o(e) {
   return (o = typeof Symbol == "function" && typeof Symbol.iterator == "symbol" ? function (e) {

@@ -1,4 +1,4 @@
-var t = require("./9.js").Buffer;
+var t = require("./buffer-browser.js").Buffer;
 var n = require("./513.js");
 module.exports = function (e, i) {
   if (t.isBuffer(e)) {

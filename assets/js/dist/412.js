@@ -2,7 +2,7 @@ require("./87.js");
 var n = require("./gl-matrix-vec3.js");
 var r = require("./32.js");
 var o = require("./88.js");
-var a = require("./42.js").EventEmitter;
+var a = require("./events.js").EventEmitter;
 var s = require("./447.js");
 var c = require("./458.js");
 var u = require("./459.js");

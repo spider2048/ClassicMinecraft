@@ -1,5 +1,5 @@
 var n = require("./190.js");
-var r = require("./42.js").EventEmitter;
+var r = require("./events.js").EventEmitter;
 var o = require("./468.js");
 function a(e, t) {
   this.element = e || document;

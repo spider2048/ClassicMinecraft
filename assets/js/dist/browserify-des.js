@@ -1,7 +1,7 @@
 var n = require("./44.js");
 var r = require("./des.js");
 var o = require("./inherits.js");
-var a = require("./2.js").Buffer;
+var a = require("./safe-buffer.js").Buffer;
 var s = {
   "des-ede3-cbc": r.CBC.instantiate(r.EDE),
   "des-ede3": r.EDE,

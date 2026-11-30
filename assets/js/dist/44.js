@@ -1,6 +1,6 @@
-var n = require("./2.js").Buffer;
+var n = require("./safe-buffer.js").Buffer;
 var r = require("./128.js").Transform;
-var o = require("./124.js").StringDecoder;
+var o = require("./string_decoder.js").StringDecoder;
 function a(e) {
   r.call(this);
   this.hashMode = typeof e == "string";

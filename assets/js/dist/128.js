@@ -1,5 +1,5 @@
 module.exports = r;
-var n = require("./42.js").EventEmitter;
+var n = require("./events.js").EventEmitter;
 function r() {
   n.call(this);
 }

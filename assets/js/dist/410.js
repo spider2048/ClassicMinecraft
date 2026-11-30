@@ -1,6 +1,6 @@
 module.exports = o;
 var n = require("./172.js");
-var r = require("./68.js");
+var r = require("./core-util-is.js");
 function o(e) {
   if (!(this instanceof o)) {
     return new o(e);

@@ -1,9 +1,9 @@
-var e = require("./15.js");
-var n = require("./27.js");
+var e = require("./core-js-global.js");
+var n = require("./process-browser.js");
 function r() {
   throw new Error("secure random number generation not supported by this browser\nuse chrome, FireFox or Internet Explorer 11");
 }
-var o = require("./2.js");
+var o = require("./safe-buffer.js");
 var a = require("./53.js");
 var s = o.Buffer;
 var c = o.kMaxLength;

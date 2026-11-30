@@ -1,5 +1,5 @@
 var n = require("./89.js");
-var r = require("./2.js").Buffer;
+var r = require("./safe-buffer.js").Buffer;
 var o = require("./44.js");
 function a(e, t, i, a) {
   o.call(this);

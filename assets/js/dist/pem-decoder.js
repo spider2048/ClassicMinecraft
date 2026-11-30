@@ -1,5 +1,5 @@
 var n = require("./inherits.js");
-var r = require("./9.js").Buffer;
+var r = require("./buffer-browser.js").Buffer;
 var o = require("./der-decoder.js");
 function a(e) {
   o.call(this, e);

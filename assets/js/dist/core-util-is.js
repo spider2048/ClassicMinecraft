@@ -1,4 +1,4 @@
-var e = require("./9.js").Buffer;
+var e = require("./buffer-browser.js").Buffer;
 function i(e) {
   return (i = typeof Symbol == "function" && typeof Symbol.iterator == "symbol" ? function (e) {
     return typeof e;

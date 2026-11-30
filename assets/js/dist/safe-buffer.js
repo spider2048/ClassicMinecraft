@@ -1,4 +1,4 @@
-var n = require("./9.js");
+var n = require("./buffer-browser.js");
 var r = n.Buffer;
 function o(e, t) {
   for (var i in e) {

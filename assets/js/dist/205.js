@@ -3,7 +3,7 @@ var r = require("./129.js");
 var o = require("./130.js");
 var a = require("./203.js");
 var s = require("./204.js");
-var c = require("./2.js").Buffer;
+var c = require("./safe-buffer.js").Buffer;
 var u = c.alloc(128);
 var l = {
   md5: 16,

@@ -1,4 +1,4 @@
-var n = require("./2.js").Buffer;
+var n = require("./safe-buffer.js").Buffer;
 var r = n.isEncoding || function (e) {
   switch ((e = "" + e) && e.toLowerCase()) {
     case "hex":

@@ -1,7 +1,7 @@
 var n = require("./32.js");
 require("./88.js");
 var r = require("./460.js");
-var o = require("./42.js").EventEmitter;
+var o = require("./events.js").EventEmitter;
 var a = require("./461.js");
 module.exports = function (e, t) {
   return new c(e, t);

@@ -1,4 +1,4 @@
-var e = require("./15.js");
+var e = require("./core-js-global.js");
 require("./core-js-shim.js");
 require("./373.js");
 require("./375.js");

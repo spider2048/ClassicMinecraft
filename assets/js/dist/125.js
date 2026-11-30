@@ -1,5 +1,5 @@
-var e = require("./15.js");
-var n = require("./9.js").Buffer;
+var e = require("./core-js-global.js");
+var n = require("./buffer-browser.js").Buffer;
 var r = require("./126.js");
 var o = require("./484.js");
 e.__TYPEDARRAY_POOL ||= {

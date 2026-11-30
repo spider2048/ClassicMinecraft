@@ -1,4 +1,4 @@
-var e = require("./9.js").Buffer;
+var e = require("./buffer-browser.js").Buffer;
 var n = require("./70.js");
 function r(e) {
   e._prev = e._cipher.encryptBlock(e._prev);

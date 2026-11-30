@@ -1,5 +1,5 @@
-var n = require("./27.js");
-var r = require("./15.js");
+var n = require("./process-browser.js");
+var r = require("./core-js-global.js");
 var o;
 var a;
 var s;

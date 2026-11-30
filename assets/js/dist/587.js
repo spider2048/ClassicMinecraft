@@ -6,7 +6,7 @@ var s = require("./224.js");
 var c = require("./bn.js");
 var u = require("./225.js");
 var l = require("./134.js");
-var h = require("./2.js").Buffer;
+var h = require("./safe-buffer.js").Buffer;
 module.exports = function (e, t, i) {
   var f;
   f = e.padding ? e.padding : i ? 1 : 4;

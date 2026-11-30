@@ -1,5 +1,5 @@
 var t = require("./41.js");
-var n = require("./9.js").Buffer;
+var n = require("./buffer-browser.js").Buffer;
 function r(e, i, n, r, o, a, s) {
   try {
     var c = e[a](s);

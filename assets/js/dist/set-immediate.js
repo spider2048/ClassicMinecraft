@@ -1,5 +1,5 @@
-var e = require("./15.js");
-var t = require("./27.js");
+var e = require("./core-js-global.js");
+var t = require("./process-browser.js");
 (function (e, i) {
   "use strict";
 

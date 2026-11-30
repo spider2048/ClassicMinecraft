@@ -1,25 +1,25 @@
-var t = require("./15.js");
-var n = require("./27.js");
-var r = require("./86.js");
+var t = require("./core-js-global.js");
+var n = require("./process-browser.js");
+var r = require("./process-nextick-args.js");
 module.exports = y;
 var o;
 var a = require("./core-js-_is-array-stringtag.js");
 y.ReadableState = v;
-require("./42.js").EventEmitter;
+require("./events.js").EventEmitter;
 function s(e, t) {
   return e.listeners(t).length;
 }
-var c = require("./170.js");
-var u = require("./2.js").Buffer;
+var c = require("./readable-stream-event-emitter.js");
+var u = require("./safe-buffer.js").Buffer;
 var l = t.Uint8Array || function () {};
-var h = require("./68.js");
+var h = require("./core-util-is.js");
 h.inherits = require("./inherits.js");
 var f = require("./404.js");
 var d = undefined;
 d = f && f.debuglog ? f.debuglog("stream") : function () {};
 var p;
-var m = require("./405.js");
-var g = require("./171.js");
+var m = require("./readable-stream-buffer-list.js");
+var g = require("./readable-stream-destroy.js");
 h.inherits(y, c);
 var _ = ["error", "close", "destroy", "pause", "resume"];
 function v(e, t) {
@@ -54,7 +54,7 @@ function v(e, t) {
   this.decoder = null;
   this.encoding = null;
   if (e.encoding) {
-    p ||= require("./124.js").StringDecoder;
+    p ||= require("./string_decoder.js").StringDecoder;
     this.decoder = new p(e.encoding);
     this.encoding = e.encoding;
   }
@@ -198,7 +198,7 @@ y.prototype.isPaused = function () {
   return this._readableState.flowing === false;
 };
 y.prototype.setEncoding = function (e) {
-  p ||= require("./124.js").StringDecoder;
+  p ||= require("./string_decoder.js").StringDecoder;
   this._readableState.decoder = new p(e);
   this._readableState.encoding = e;
   return this;

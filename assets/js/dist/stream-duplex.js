@@ -1,4 +1,4 @@
-var n = require("./86.js");
+var n = require("./process-nextick-args.js");
 var r = Object.keys || function (e) {
   var t = [];
   for (var i in e) {
@@ -7,7 +7,7 @@ var r = Object.keys || function (e) {
   return t;
 };
 module.exports = h;
-var o = require("./68.js");
+var o = require("./core-util-is.js");
 o.inherits = require("./inherits.js");
 var a = require("./stream-readable.js");
 var s = require("./stream-writable.js");

@@ -1,4 +1,4 @@
-var n = require("./2.js").Buffer;
+var n = require("./safe-buffer.js").Buffer;
 function r(e, t, i) {
   var r = e._cipher.encryptBlock(e._prev)[0] ^ t;
   e._prev = n.concat([e._prev.slice(1), n.from([i ? t : r])]);

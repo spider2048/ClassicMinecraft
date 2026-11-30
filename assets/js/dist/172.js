@@ -1,6 +1,6 @@
 module.exports = a;
 var n = require("./stream-duplex.js");
-var r = require("./68.js");
+var r = require("./core-util-is.js");
 function o(e, t) {
   var i = this._transformState;
   i.transforming = false;

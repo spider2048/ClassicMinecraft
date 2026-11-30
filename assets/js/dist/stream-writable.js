@@ -1,7 +1,7 @@
-var t = require("./27.js");
-var n = require("./407.js").setImmediate;
-var r = require("./15.js");
-var o = require("./86.js");
+var t = require("./process-browser.js");
+var n = require("./readable-stream-timers.js").setImmediate;
+var r = require("./core-js-global.js");
+var o = require("./process-nextick-args.js");
 function a(e) {
   var t = this;
   this.next = null;
@@ -28,16 +28,16 @@ module.exports = v;
 var s;
 var c = !t.browser && ["v0.10", "v0.9."].indexOf(t.version.slice(0, 5)) > -1 ? n : o.nextTick;
 v.WritableState = _;
-var u = require("./68.js");
+var u = require("./core-util-is.js");
 u.inherits = require("./inherits.js");
 var l = {
-  deprecate: require("./409.js")
+  deprecate: require("./util-deprecate.js")
 };
-var h = require("./170.js");
-var f = require("./2.js").Buffer;
+var h = require("./readable-stream-event-emitter.js");
+var f = require("./safe-buffer.js").Buffer;
 var d = r.Uint8Array || function () {};
 var p;
-var m = require("./171.js");
+var m = require("./readable-stream-destroy.js");
 function g() {}
 function _(e, t) {
   s = s || require("./stream-duplex.js");

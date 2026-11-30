@@ -1,4 +1,4 @@
-var t = require("./9.js").Buffer;
+var t = require("./buffer-browser.js").Buffer;
 var i = Math.pow(2, 30) - 1;
 function n(e, i) {
   if (typeof e != "string" && !t.isBuffer(e)) {

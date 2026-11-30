@@ -1,4 +1,4 @@
-var t = require("./27.js");
+var t = require("./process-browser.js");
 var i;
 if (t.browser) {
   i = "utf-8";

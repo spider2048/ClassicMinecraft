@@ -11,7 +11,7 @@ function n(e) {
 }
 var r = require("./inherits.js");
 var o = require("./asn1-base.js").Reporter;
-var a = require("./9.js").Buffer;
+var a = require("./buffer-browser.js").Buffer;
 function s(e, t) {
   o.call(this, t);
   if (a.isBuffer(e)) {

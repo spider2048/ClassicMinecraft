@@ -1,4 +1,4 @@
-var t = require("./27.js");
+var t = require("./process-browser.js");
 if (!t.version || t.version.indexOf("v0.") === 0 || t.version.indexOf("v1.") === 0 && t.version.indexOf("v1.8.") !== 0) {
   module.exports = {
     nextTick: function (e, i, n, r) {

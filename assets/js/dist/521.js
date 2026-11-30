@@ -1,7 +1,7 @@
 var n = require("./inherits.js");
 var r = require("./198.js");
 var o = require("./63.js");
-var a = require("./2.js").Buffer;
+var a = require("./safe-buffer.js").Buffer;
 var s = new Array(160);
 function c() {
   this.init();

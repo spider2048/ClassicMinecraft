@@ -1,4 +1,4 @@
-var n = require("./2.js").Buffer;
+var n = require("./safe-buffer.js").Buffer;
 var r = require("./128.js").Transform;
 function o(e) {
   r.call(this);

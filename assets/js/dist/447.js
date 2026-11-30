@@ -1,6 +1,6 @@
 var n = require("./32.js");
 var r = require("./448.js");
-var o = require("./42.js").EventEmitter;
+var o = require("./events.js").EventEmitter;
 function a(e, t) {
   var i;
   t = t || {};

@@ -1,4 +1,4 @@
-var t = require("./15.js");
+var t = require("./core-js-global.js");
 function i(e) {
   try {
     if (!t.localStorage) {

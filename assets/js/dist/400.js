@@ -1,4 +1,4 @@
-var n = require("./27.js");
+var n = require("./process-browser.js");
 function r(e) {
   return (r = typeof Symbol == "function" && typeof Symbol.iterator == "symbol" ? function (e) {
     return typeof e;

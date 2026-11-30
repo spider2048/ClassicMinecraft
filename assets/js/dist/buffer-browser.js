@@ -1,12 +1,12 @@
-var e = require("./15.js");
+var e = require("./core-js-global.js");
 /*!
  * The buffer module from node.js, for the browser.
  *
  * @author   Feross Aboukhadijeh <feross@feross.org> <http://feross.org>
  * @license  MIT
  */
-var n = require("./398.js");
-var r = require("./399.js");
+var n = require("./base64-js.js");
+var r = require("./ieee754.js");
 var o = require("./core-js-_is-array-stringtag.js");
 function a() {
   if (c.TYPED_ARRAY_SUPPORT) {

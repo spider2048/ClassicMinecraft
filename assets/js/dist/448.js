@@ -9,7 +9,7 @@ function n(e) {
     }
   })(e);
 }
-var r = require("./42.js").EventEmitter;
+var r = require("./events.js").EventEmitter;
 var o = require("./186.js");
 var a = require("./450.js");
 var s = require("./451.js");

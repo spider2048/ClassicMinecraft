@@ -1,4 +1,4 @@
-var e = require("./9.js").Buffer;
+var e = require("./buffer-browser.js").Buffer;
 var n = require("./211.js");
 var r = require("./545.js");
 var o = require("./546.js");

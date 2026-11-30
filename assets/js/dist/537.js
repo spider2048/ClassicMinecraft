@@ -1,4 +1,4 @@
-var n = require("./2.js").Buffer;
+var n = require("./safe-buffer.js").Buffer;
 function r(e, t, i) {
   var n;
   var r;

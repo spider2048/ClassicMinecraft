@@ -1,5 +1,5 @@
 var n = require("./69.js");
-var r = require("./2.js").Buffer;
+var r = require("./safe-buffer.js").Buffer;
 function o(e) {
   var t = r.allocUnsafe(4);
   t.writeUInt32BE(e, 0);

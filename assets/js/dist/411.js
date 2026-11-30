@@ -1,4 +1,4 @@
-var e = require("./15.js");
+var e = require("./core-js-global.js");
 var i = require("./41.js");
 var n = require("./webpack-module-polyfill.js")(module);
 var r;

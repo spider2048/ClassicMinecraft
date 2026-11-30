@@ -1,6 +1,6 @@
-var t = require("./15.js");
-var n = require("./27.js");
-var r = require("./2.js").Buffer;
+var t = require("./core-js-global.js");
+var n = require("./process-browser.js");
+var r = require("./safe-buffer.js").Buffer;
 var o = t.crypto || t.msCrypto;
 if (o && o.getRandomValues) {
   module.exports = function (e, i) {

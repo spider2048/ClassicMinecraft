@@ -1,5 +1,5 @@
 var n = require("./70.js");
-var r = require("./2.js").Buffer;
+var r = require("./safe-buffer.js").Buffer;
 var o = require("./207.js");
 function a(e) {
   var t = e._cipher.encryptBlockRaw(e._prev);

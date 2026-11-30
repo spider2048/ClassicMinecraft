@@ -1,4 +1,4 @@
-var n = require("./86.js");
+var n = require("./process-nextick-args.js");
 function r(e, t) {
   e.emit("error", t);
 }

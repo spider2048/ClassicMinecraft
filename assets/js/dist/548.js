@@ -1,4 +1,4 @@
-var t = require("./9.js").Buffer;
+var t = require("./buffer-browser.js").Buffer;
 var n = require("./199.js");
 var r = require("./134.js");
 var o = require("./elliptic.js").ec;

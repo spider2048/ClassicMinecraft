@@ -1,4 +1,4 @@
-var e = require("./15.js");
+var e = require("./core-js-global.js");
 var n = e !== undefined && e || typeof self != "undefined" && self || window;
 var r = Function.prototype.apply;
 function o(e, t) {
@@ -39,6 +39,6 @@ exports._unrefActive = exports.active = function (e) {
     }, t);
   }
 };
-require("./408.js");
+require("./set-immediate.js");
 exports.setImmediate = typeof self != "undefined" && self.setImmediate || e !== undefined && e.setImmediate || this && this.setImmediate;
 exports.clearImmediate = typeof self != "undefined" && self.clearImmediate || e !== undefined && e.clearImmediate || this && this.clearImmediate;
