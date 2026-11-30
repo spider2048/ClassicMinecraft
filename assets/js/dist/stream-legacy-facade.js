@@ -4,11 +4,11 @@ function r() {
   n.call(this);
 }
 require("./inherits.js")(r, n);
-r.Readable = require("./85.js");
-r.Writable = require("./514.js");
-r.Duplex = require("./515.js");
-r.Transform = require("./516.js");
-r.PassThrough = require("./517.js");
+r.Readable = require("./stream-legacy.js");
+r.Writable = require("./stream-writable-alias.js");
+r.Duplex = require("./stream-duplex-alias.js");
+r.Transform = require("./stream-transform-alias.js");
+r.PassThrough = require("./stream-passthrough-alias.js");
 r.Stream = r;
 r.prototype.pipe = function (e, t) {
   var i = this;

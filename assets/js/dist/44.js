@@ -1,5 +1,5 @@
 var n = require("./safe-buffer.js").Buffer;
-var r = require("./128.js").Transform;
+var r = require("./stream-legacy-facade.js").Transform;
 var o = require("./string_decoder.js").StringDecoder;
 function a(e) {
   r.call(this);

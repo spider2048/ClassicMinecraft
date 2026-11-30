@@ -1,6 +1,6 @@
 var t = require("./buffer-browser.js").Buffer;
 var n = require("./69.js");
-var r = require("./128.js");
+var r = require("./stream-legacy-facade.js");
 var o = require("./inherits.js");
 var a = require("./548.js");
 var s = require("./584.js");

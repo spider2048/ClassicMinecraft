@@ -1,5 +1,5 @@
 var n = require("./safe-buffer.js").Buffer;
-var r = require("./128.js").Transform;
+var r = require("./stream-legacy-facade.js").Transform;
 function o(e) {
   r.call(this);
   this._block = n.allocUnsafe(e);

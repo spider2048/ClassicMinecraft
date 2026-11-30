@@ -30,7 +30,7 @@ var a = require("./400.js")("simple-peer");
 var s = require("./403.js");
 var c = require("./inherits.js");
 var u = require("./53.js");
-var l = require("./85.js");
+var l = require("./stream-legacy.js");
 var h = 5000;
 function f(e) {
   var i;

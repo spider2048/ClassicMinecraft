@@ -1,5 +1,5 @@
 module.exports = o;
-var n = require("./172.js");
+var n = require("./stream-transform.js");
 var r = require("./core-util-is.js");
 function o(e) {
   if (!(this instanceof o)) {
