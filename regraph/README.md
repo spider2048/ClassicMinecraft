@@ -1,4 +1,8 @@
-# regraph
+# 🕸️ regraph
+
+[![MCP server](https://img.shields.io/badge/interface-FastMCP-7c3aed)](#start-the-mcp-server)
+[![database](https://img.shields.io/badge/database-LadybugDB-0ea5e9)](#layout)
+[![status](https://img.shields.io/badge/graph-decompilation%20trail-green)](#use-it-from-an-agent)
 
 `regraph` is the graph store used during the Classic Minecraft decompilation. It is a small Python package that exposes a LadybugDB graph through a FastMCP server. The graph records one node per webpack module, the project/subproject hierarchy, dependency edges, recovered descriptions, hashes, ranks, and decompilation status.
 
@@ -29,6 +33,13 @@ python -m regraph.mcp_server \
   --port 8080
 ```
 
+The HTTP server stays alive until you stop it. If you started it in the foreground, press `Ctrl+C`. If you started it in the background, find your own PID and terminate only that process:
+
+```bash
+ps -eo pid,args | grep '[r]egraph.mcp_server'
+kill <PID>
+```
+
 For stdio transport instead:
 
 ```bash
@@ -49,7 +60,7 @@ The project MCP client configuration is `.pi/mcp.json`:
 }
 ```
 
-## Use it from an agent
+## 🤖 Use it from an agent
 
 Agents should use the regraph MCP tools through codemode, not direct database scripts. The canonical tools are:
 
@@ -100,7 +111,7 @@ const r = await tools.mcp__regraph__cypher({
 });
 ```
 
-## Validate
+## ✅ Validate
 
 In an environment with the dependencies installed:
 
