@@ -1,4 +1,4 @@
-var n = require("./28.js");
+var n = require("./core-js-_to-integer.js");
 var r = require("./10.js");
 module.exports = function (e) {
   if (e === undefined) {

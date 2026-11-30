@@ -1,6 +1,6 @@
-var n = require("./22.js");
-var r = require("./20.js");
-var o = require("./98.js")("IE_PROTO");
+var n = require("./core-js-_has.js");
+var r = require("./core-js-_to-object.js");
+var o = require("./core-js-_shared-key.js")("IE_PROTO");
 var a = Object.prototype;
 module.exports = Object.getPrototypeOf || function (e) {
   e = r(e);

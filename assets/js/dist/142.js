@@ -10,7 +10,7 @@ function n(e) {
   })(e);
 }
 var r = require("./24.js");
-var o = require("./51.js").f;
+var o = require("./core-js-_object-gopn.js").f;
 var a = {}.toString;
 var s = (typeof window == "undefined" ? "undefined" : n(window)) == "object" && window && Object.getOwnPropertyNames ? Object.getOwnPropertyNames(window) : [];
 module.exports.f = function (e) {

@@ -1,4 +1,4 @@
-var n = require("./5.js").parseFloat;
+var n = require("./core-js-_global.js").parseFloat;
 var r = require("./76.js").trim;
 module.exports = 1 / n(require("./103.js") + "-0") != -Infinity ? function (e) {
   var t = r(String(e), 3);

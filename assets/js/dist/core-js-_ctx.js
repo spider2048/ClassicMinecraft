@@ -1,4 +1,4 @@
-var n = require("./35.js");
+var n = require("./core-js-_a-function.js");
 module.exports = function (e, t, i) {
   n(e);
   if (t === undefined) {

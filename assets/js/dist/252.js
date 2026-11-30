@@ -1,9 +1,9 @@
 var n = require("./6.js");
-var r = require("./52.js");
+var r = require("./core-js-_object-gpo.js");
 var o = require("./8.js")("hasInstance");
 var a = Function.prototype;
 if (!(o in a)) {
-  require("./12.js").f(a, o, {
+  require("./core-js-_object-dp.js").f(a, o, {
     value: function (e) {
       if (typeof this != "function" || !n(e)) {
         return false;

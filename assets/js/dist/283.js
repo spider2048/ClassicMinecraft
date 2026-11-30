@@ -1,5 +1,5 @@
 var n = require("./0.js");
-var r = require("./107.js");
+var r = require("./core-js-_math-expm1.js");
 var o = Math.exp;
 n(n.S, "Math", {
   tanh: function (e) {

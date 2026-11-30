@@ -1,6 +1,6 @@
 var n = require("./0.js");
-var r = require("./14.js");
-var o = require("./5.js");
+var r = require("./core-js-_core.js");
+var o = require("./core-js-_global.js");
 var a = require("./67.js");
 var s = require("./161.js");
 n(n.P + n.R, "Promise", {

@@ -1,10 +1,10 @@
-var n = require("./5.js");
-var r = require("./23.js");
-var o = require("./22.js");
-var a = require("./46.js")("src");
+var n = require("./core-js-_global.js");
+var r = require("./core-js-_hide.js");
+var o = require("./core-js-_has.js");
+var a = require("./core-js-_uid.js")("src");
 var s = Function.toString;
 var c = ("" + s).split("toString");
-require("./14.js").inspectSource = function (e) {
+require("./core-js-_core.js").inspectSource = function (e) {
   return s.call(e);
 };
 (module.exports = function (e, t, i, s) {

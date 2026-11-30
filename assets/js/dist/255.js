@@ -1,12 +1,12 @@
-var n = require("./5.js");
-var r = require("./22.js");
-var o = require("./36.js");
+var n = require("./core-js-_global.js");
+var r = require("./core-js-_has.js");
+var o = require("./core-js-_cof.js");
 var a = require("./104.js");
-var s = require("./39.js");
-var c = require("./3.js");
-var u = require("./51.js").f;
+var s = require("./core-js-_to-primitive.js");
+var c = require("./core-js-_fails.js");
+var u = require("./core-js-_object-gopn.js").f;
 var l = require("./29.js").f;
-var h = require("./12.js").f;
+var h = require("./core-js-_object-dp.js").f;
 var f = require("./76.js").trim;
 var d = n.Number;
 var p = d;
@@ -64,12 +64,12 @@ if (!d(" 0o1") || !d("0b1") || d("+0x1")) {
     }
   };
   var y;
-  for (var b = require("./13.js") ? u(p) : "MAX_VALUE,MIN_VALUE,NaN,NEGATIVE_INFINITY,POSITIVE_INFINITY,EPSILON,isFinite,isInteger,isNaN,isSafeInteger,MAX_SAFE_INTEGER,MIN_SAFE_INTEGER,parseFloat,parseInt,isInteger".split(","), E = 0; b.length > E; E++) {
+  for (var b = require("./core-js-_descriptors.js") ? u(p) : "MAX_VALUE,MIN_VALUE,NaN,NEGATIVE_INFINITY,POSITIVE_INFINITY,EPSILON,isFinite,isInteger,isNaN,isSafeInteger,MAX_SAFE_INTEGER,MIN_SAFE_INTEGER,parseFloat,parseInt,isInteger".split(","), E = 0; b.length > E; E++) {
     if (r(p, y = b[E]) && !r(d, y)) {
       h(d, y, l(p, y));
     }
   }
   d.prototype = m;
   m.constructor = d;
-  require("./19.js")(n, "Number", d);
+  require("./core-js-_redefine.js")(n, "Number", d);
 }

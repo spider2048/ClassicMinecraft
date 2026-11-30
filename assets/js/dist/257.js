@@ -1,5 +1,5 @@
 var n = require("./0.js");
-var r = require("./3.js");
+var r = require("./core-js-_fails.js");
 var o = require("./149.js");
 var a = 1 .toPrecision;
 n(n.P + n.F * (r(function () {

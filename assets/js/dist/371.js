@@ -1,9 +1,9 @@
-var n = require("./12.js");
+var n = require("./core-js-_object-dp.js");
 var r = require("./29.js");
-var o = require("./52.js");
-var a = require("./22.js");
+var o = require("./core-js-_object-gpo.js");
+var a = require("./core-js-_has.js");
 var s = require("./0.js");
-var c = require("./45.js");
+var c = require("./core-js-_property-desc.js");
 var u = require("./4.js");
 var l = require("./6.js");
 s(s.S, "Reflect", {

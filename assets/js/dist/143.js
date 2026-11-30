@@ -1,10 +1,10 @@
 var n = require("./48.js");
-var r = require("./75.js");
-var o = require("./65.js");
-var a = require("./20.js");
-var s = require("./64.js");
+var r = require("./core-js-_object-gops.js");
+var o = require("./core-js-_object-pie.js");
+var a = require("./core-js-_to-object.js");
+var s = require("./core-js-_iobject.js");
 var c = Object.assign;
-module.exports = !c || require("./3.js")(function () {
+module.exports = !c || require("./core-js-_fails.js")(function () {
   var e = {};
   var t = {};
   var i = Symbol();

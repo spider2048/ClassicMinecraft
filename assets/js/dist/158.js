@@ -1,6 +1,6 @@
-if (require("./13.js") && /./g.flags != "g") {
-  require("./12.js").f(RegExp.prototype, "flags", {
+if (require("./core-js-_descriptors.js") && /./g.flags != "g") {
+  require("./core-js-_object-dp.js").f(RegExp.prototype, "flags", {
     configurable: true,
-    get: require("./78.js")
+    get: require("./core-js-_flags.js")
   });
 }

@@ -1,2 +1,2 @@
 require("./376.js");
-module.exports = require("./14.js").String.padStart;
+module.exports = require("./core-js-_core.js").String.padStart;

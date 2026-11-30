@@ -1,7 +1,7 @@
-var n = require("./51.js");
-var r = require("./75.js");
+var n = require("./core-js-_object-gopn.js");
+var r = require("./core-js-_object-gops.js");
 var o = require("./4.js");
-var a = require("./5.js").Reflect;
+var a = require("./core-js-_global.js").Reflect;
 module.exports = a && a.ownKeys || function (e) {
   var t = n.f(o(e));
   var i = r.f;

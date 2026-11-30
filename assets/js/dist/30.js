@@ -1,6 +1,6 @@
 var n = require("./0.js");
-var r = require("./14.js");
-var o = require("./3.js");
+var r = require("./core-js-_core.js");
+var o = require("./core-js-_fails.js");
 module.exports = function (e, t) {
   var i = (r.Object || {})[e] || Object[e];
   var a = {};

@@ -1,6 +1,6 @@
 var n;
 var r;
-var o = require("./78.js");
+var o = require("./core-js-_flags.js");
 var a = RegExp.prototype.exec;
 var s = String.prototype.replace;
 var c = a;

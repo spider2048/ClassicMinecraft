@@ -1,6 +1,6 @@
 var n = require("./0.js");
 var r = Math.imul;
-n(n.S + n.F * require("./3.js")(function () {
+n(n.S + n.F * require("./core-js-_fails.js")(function () {
   return r(4294967295, 5) != -5 || r.length != 2;
 }), "Math", {
   imul: function (e, t) {

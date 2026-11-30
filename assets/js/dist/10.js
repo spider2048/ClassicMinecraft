@@ -1,4 +1,4 @@
-var n = require("./28.js");
+var n = require("./core-js-_to-integer.js");
 var r = Math.min;
 module.exports = function (e) {
   if (e > 0) {

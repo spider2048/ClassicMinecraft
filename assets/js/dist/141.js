@@ -1,7 +1,7 @@
-var n = require("./12.js");
+var n = require("./core-js-_object-dp.js");
 var r = require("./4.js");
 var o = require("./48.js");
-module.exports = require("./13.js") ? Object.defineProperties : function (e, t) {
+module.exports = require("./core-js-_descriptors.js") ? Object.defineProperties : function (e, t) {
   r(e);
   var i;
   var a = o(t);

@@ -1,7 +1,7 @@
 var n = require("./0.js");
-var r = require("./107.js");
+var r = require("./core-js-_math-expm1.js");
 var o = Math.exp;
-n(n.S + n.F * require("./3.js")(function () {
+n(n.S + n.F * require("./core-js-_fails.js")(function () {
   return !Math.sinh(-2e-17) != -2e-17;
 }), "Math", {
   sinh: function (e) {

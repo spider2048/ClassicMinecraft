@@ -1,8 +1,8 @@
 var n = require("./4.js");
 var r = require("./138.js");
-var o = require("./39.js");
+var o = require("./core-js-_to-primitive.js");
 var a = Object.defineProperty;
-exports.f = require("./13.js") ? Object.defineProperty : function (e, t, i) {
+exports.f = require("./core-js-_descriptors.js") ? Object.defineProperty : function (e, t, i) {
   n(e);
   t = o(t, true);
   n(i);

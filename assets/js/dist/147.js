@@ -1,4 +1,4 @@
-var n = require("./5.js").parseInt;
+var n = require("./core-js-_global.js").parseInt;
 var r = require("./76.js").trim;
 var o = require("./103.js");
 var a = /^[-+]?0[xX]/;

@@ -1,5 +1,5 @@
-var n = require("./20.js");
-var r = require("./52.js");
+var n = require("./core-js-_to-object.js");
+var r = require("./core-js-_object-gpo.js");
 require("./30.js")("getPrototypeOf", function () {
   return function (e) {
     return r(n(e));

@@ -1,8 +1,8 @@
-var n = require("./12.js");
+var n = require("./core-js-_object-dp.js");
 var r = require("./0.js");
 var o = require("./4.js");
-var a = require("./39.js");
-r(r.S + r.F * require("./3.js")(function () {
+var a = require("./core-js-_to-primitive.js");
+r(r.S + r.F * require("./core-js-_fails.js")(function () {
   Reflect.defineProperty(n.f({}, 1, {
     value: 1
   }), 1, {

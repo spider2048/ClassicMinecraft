@@ -1,4 +1,4 @@
-var n = require("./106.js");
+var n = require("./core-js-_math-sign.js");
 var r = Math.pow;
 var o = r(2, -52);
 var a = r(2, -23);

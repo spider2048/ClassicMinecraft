@@ -1,5 +1,5 @@
 var n = require("./6.js");
-var r = require("./40.js").onFreeze;
+var r = require("./core-js-_meta.js").onFreeze;
 require("./30.js")("freeze", function (e) {
   return function (t) {
     if (e && n(t)) {

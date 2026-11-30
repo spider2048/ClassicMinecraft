@@ -1,6 +1,6 @@
-var n = require("./5.js");
-var r = require("./12.js");
-var o = require("./13.js");
+var n = require("./core-js-_global.js");
+var r = require("./core-js-_object-dp.js");
+var o = require("./core-js-_descriptors.js");
 var a = require("./8.js")("species");
 module.exports = function (e) {
   var t = n[e];

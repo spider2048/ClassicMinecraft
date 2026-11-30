@@ -1,2 +1,2 @@
-var n = require("./5.js").document;
+var n = require("./core-js-_global.js").document;
 module.exports = n && n.documentElement;

@@ -1,6 +1,6 @@
-var n = require("./34.js");
-var r = require("./64.js");
-var o = require("./20.js");
+var n = require("./core-js-_ctx.js");
+var r = require("./core-js-_iobject.js");
+var o = require("./core-js-_to-object.js");
 var a = require("./10.js");
 var s = require("./321.js");
 module.exports = function (e, t) {

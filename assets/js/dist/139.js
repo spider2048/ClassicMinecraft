@@ -1,8 +1,8 @@
-var n = require("./5.js");
-var r = require("./14.js");
-var o = require("./47.js");
+var n = require("./core-js-_global.js");
+var r = require("./core-js-_core.js");
+var o = require("./core-js-_library.js");
 var a = require("./97.js");
-var s = require("./12.js").f;
+var s = require("./core-js-_object-dp.js").f;
 module.exports = function (e) {
   var t = r.Symbol ||= o ? {} : n.Symbol || {};
   if (e.charAt(0) != "_" && !(e in t)) {

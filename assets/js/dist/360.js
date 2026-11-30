@@ -1,11 +1,11 @@
 var n = require("./0.js");
 var r = require("./50.js");
-var o = require("./35.js");
+var o = require("./core-js-_a-function.js");
 var a = require("./4.js");
 var s = require("./6.js");
-var c = require("./3.js");
+var c = require("./core-js-_fails.js");
 var u = require("./145.js");
-var l = (require("./5.js").Reflect || {}).construct;
+var l = (require("./core-js-_global.js").Reflect || {}).construct;
 var h = c(function () {
   function e() {}
   return !(l(function () {}, [], e) instanceof e);

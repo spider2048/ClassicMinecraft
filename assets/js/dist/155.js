@@ -1,5 +1,5 @@
-var n = require("./20.js");
-var r = require("./49.js");
+var n = require("./core-js-_to-object.js");
+var r = require("./core-js-_to-length.js");
 var o = require("./10.js");
 module.exports = [].copyWithin || function (e, t) {
   var i = n(this);

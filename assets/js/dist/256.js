@@ -1,5 +1,5 @@
 var n = require("./0.js");
-var r = require("./28.js");
+var r = require("./core-js-_to-integer.js");
 var o = require("./149.js");
 var a = require("./105.js");
 var s = 1 .toFixed;
@@ -38,7 +38,7 @@ var p = function e(t, i, n) {
     return e(t * t, i / 2, n);
   }
 };
-n(n.P + n.F * (!!s && (0.00008.toFixed(3) !== "0.000" || 0.9.toFixed(0) !== "1" || 1.255.toFixed(2) !== "1.25" || 1000000000000000100 .toFixed(0) !== "1000000000000000128") || !require("./3.js")(function () {
+n(n.P + n.F * (!!s && (0.00008.toFixed(3) !== "0.000" || 0.9.toFixed(0) !== "1" || 1.255.toFixed(2) !== "1.25" || 1000000000000000100 .toFixed(0) !== "1000000000000000128") || !require("./core-js-_fails.js")(function () {
   s.call({});
 })), "Number", {
   toFixed: function (e) {

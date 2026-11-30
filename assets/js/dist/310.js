@@ -1,4 +1,4 @@
-var n = require("./3.js");
+var n = require("./core-js-_fails.js");
 var r = Date.prototype.getTime;
 var o = Date.prototype.toISOString;
 function a(e) {

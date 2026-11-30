@@ -1,7 +1,7 @@
 var n = require("./0.js");
-var r = require("./35.js");
-var o = require("./20.js");
-var a = require("./3.js");
+var r = require("./core-js-_a-function.js");
+var o = require("./core-js-_to-object.js");
+var a = require("./core-js-_fails.js");
 var s = [].sort;
 var c = [1, 2, 3];
 n(n.P + n.F * (a(function () {

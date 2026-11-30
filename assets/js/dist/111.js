@@ -1,5 +1,5 @@
 var n = require("./6.js");
-var r = require("./36.js");
+var r = require("./core-js-_cof.js");
 var o = require("./8.js")("match");
 module.exports = function (e) {
   var t;

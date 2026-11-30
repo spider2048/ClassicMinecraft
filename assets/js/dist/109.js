@@ -1,11 +1,11 @@
-var n = require("./47.js");
+var n = require("./core-js-_library.js");
 var r = require("./0.js");
-var o = require("./19.js");
-var a = require("./23.js");
-var s = require("./57.js");
+var o = require("./core-js-_redefine.js");
+var a = require("./core-js-_hide.js");
+var s = require("./core-js-_iterators.js");
 var c = require("./152.js");
 var u = require("./56.js");
-var l = require("./52.js");
+var l = require("./core-js-_object-gpo.js");
 var h = require("./8.js")("iterator");
 var f = ![].keys || !("next" in [].keys());
 function d() {

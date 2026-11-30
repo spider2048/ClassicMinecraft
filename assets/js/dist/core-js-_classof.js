@@ -1,4 +1,4 @@
-var n = require("./36.js");
+var n = require("./core-js-_cof.js");
 var r = require("./8.js")("toStringTag");
 var o = n(function () {
   return arguments;

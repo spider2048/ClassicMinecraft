@@ -2,10 +2,10 @@ var n = require("./0.js");
 var r = require("./84.js");
 var o = require("./121.js");
 var a = require("./4.js");
-var s = require("./49.js");
+var s = require("./core-js-_to-length.js");
 var c = require("./10.js");
 var u = require("./6.js");
-var l = require("./5.js").ArrayBuffer;
+var l = require("./core-js-_global.js").ArrayBuffer;
 var h = require("./67.js");
 var f = o.ArrayBuffer;
 var d = o.DataView;
@@ -20,7 +20,7 @@ n(n.S + n.F * !r.CONSTR, "ArrayBuffer", {
     return p && p(e) || u(e) && g in e;
   }
 });
-n(n.P + n.U + n.F * require("./3.js")(function () {
+n(n.P + n.U + n.F * require("./core-js-_fails.js")(function () {
   return !new f(2).slice(1, undefined).byteLength;
 }), "ArrayBuffer", {
   slice: function (e, t) {

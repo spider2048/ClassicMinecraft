@@ -1,10 +1,10 @@
 var n = require("./0.js");
 var r = require("./101.js");
-var o = require("./36.js");
-var a = require("./49.js");
+var o = require("./core-js-_cof.js");
+var a = require("./core-js-_to-length.js");
 var s = require("./10.js");
 var c = [].slice;
-n(n.P + n.F * require("./3.js")(function () {
+n(n.P + n.F * require("./core-js-_fails.js")(function () {
   if (r) {
     c.call(r);
   }

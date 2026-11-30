@@ -1,4 +1,4 @@
-module.exports = !require("./3.js")(function () {
+module.exports = !require("./core-js-_fails.js")(function () {
   return Object.defineProperty({}, "a", {
     get: function () {
       return 7;

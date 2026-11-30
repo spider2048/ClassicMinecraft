@@ -9,7 +9,7 @@ function o(e, t) {
 module.exports = {
   set: Object.setPrototypeOf || ("__proto__" in {} ? function (e, t, n) {
     try {
-      (n = require("./34.js")(Function.call, require("./29.js").f(Object.prototype, "__proto__").set, 2))(e, []);
+      (n = require("./core-js-_ctx.js")(Function.call, require("./29.js").f(Object.prototype, "__proto__").set, 2))(e, []);
       t = !(e instanceof Array);
     } catch (e) {
       t = true;

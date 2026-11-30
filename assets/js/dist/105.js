@@ -1,5 +1,5 @@
-var n = require("./28.js");
-var r = require("./37.js");
+var n = require("./core-js-_to-integer.js");
+var r = require("./core-js-_defined.js");
 module.exports = function (e) {
   var t = String(r(this));
   var i = "";

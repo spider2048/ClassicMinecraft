@@ -1,11 +1,11 @@
-var n = require("./65.js");
-var r = require("./45.js");
+var n = require("./core-js-_object-pie.js");
+var r = require("./core-js-_property-desc.js");
 var o = require("./24.js");
-var a = require("./39.js");
-var s = require("./22.js");
+var a = require("./core-js-_to-primitive.js");
+var s = require("./core-js-_has.js");
 var c = require("./138.js");
 var u = Object.getOwnPropertyDescriptor;
-exports.f = require("./13.js") ? u : function (e, t) {
+exports.f = require("./core-js-_descriptors.js") ? u : function (e, t) {
   e = o(e);
   t = a(t, true);
   if (c) {

@@ -1,3 +1,3 @@
 require("./159.js");
 require("./388.js");
-module.exports = require("./14.js").Promise.finally;
+module.exports = require("./core-js-_core.js").Promise.finally;

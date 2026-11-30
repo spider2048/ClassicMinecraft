@@ -1,6 +1,6 @@
 var n = require("./0.js");
-var r = require("./37.js");
-var o = require("./3.js");
+var r = require("./core-js-_defined.js");
+var o = require("./core-js-_fails.js");
 var a = require("./103.js");
 var s = "[" + a + "]";
 var c = RegExp("^" + s + s + "*");

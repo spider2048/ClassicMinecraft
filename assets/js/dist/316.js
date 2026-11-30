@@ -1,6 +1,6 @@
 var n = require("./0.js");
 var r = require("./114.js");
-n(n.S + n.F * require("./3.js")(function () {
+n(n.S + n.F * require("./core-js-_fails.js")(function () {
   function e() {}
   return !(Array.of.call(e) instanceof e);
 }), "Array", {

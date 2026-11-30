@@ -1,6 +1,6 @@
 var n = require("./10.js");
 var r = require("./105.js");
-var o = require("./37.js");
+var o = require("./core-js-_defined.js");
 module.exports = function (e, t, i, a) {
   var s = String(o(e));
   var c = s.length;

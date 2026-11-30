@@ -1,4 +1,4 @@
-var n = require("./35.js");
+var n = require("./core-js-_a-function.js");
 var r = require("./6.js");
 var o = require("./146.js");
 var a = [].slice;

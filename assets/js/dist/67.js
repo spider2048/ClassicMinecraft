@@ -1,5 +1,5 @@
 var n = require("./4.js");
-var r = require("./35.js");
+var r = require("./core-js-_a-function.js");
 var o = require("./8.js")("species");
 module.exports = function (e, t) {
   var i;

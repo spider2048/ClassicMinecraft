@@ -1,8 +1,8 @@
 require("./157.js");
-var n = require("./19.js");
-var r = require("./23.js");
-var o = require("./3.js");
-var a = require("./37.js");
+var n = require("./core-js-_redefine.js");
+var r = require("./core-js-_hide.js");
+var o = require("./core-js-_fails.js");
+var a = require("./core-js-_defined.js");
 var s = require("./8.js");
 var c = require("./118.js");
 var u = s("species");

@@ -1,12 +1,12 @@
 require("./158.js");
 var n = require("./4.js");
-var r = require("./78.js");
-var o = require("./13.js");
+var r = require("./core-js-_flags.js");
+var o = require("./core-js-_descriptors.js");
 var a = /./.toString;
 function s(e) {
-  require("./19.js")(RegExp.prototype, "toString", e, true);
+  require("./core-js-_redefine.js")(RegExp.prototype, "toString", e, true);
 }
-if (require("./3.js")(function () {
+if (require("./core-js-_fails.js")(function () {
   return a.call({
     source: "a",
     flags: "b"

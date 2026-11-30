@@ -1,5 +1,5 @@
 var n = require("./0.js");
-var r = require("./49.js");
+var r = require("./core-js-_to-length.js");
 var o = String.fromCharCode;
 var a = String.fromCodePoint;
 n(n.S + n.F * (!!a && a.length != 1), "String", {

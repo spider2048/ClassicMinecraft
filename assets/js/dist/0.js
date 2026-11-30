@@ -1,8 +1,8 @@
-var n = require("./5.js");
-var r = require("./14.js");
-var o = require("./23.js");
-var a = require("./19.js");
-var s = require("./34.js");
+var n = require("./core-js-_global.js");
+var r = require("./core-js-_core.js");
+var o = require("./core-js-_hide.js");
+var a = require("./core-js-_redefine.js");
+var s = require("./core-js-_ctx.js");
 var c = function e(t, i, c) {
   var u;
   var l;

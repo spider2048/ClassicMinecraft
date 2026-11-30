@@ -1,4 +1,4 @@
-var n = require("./5.js");
+var n = require("./core-js-_global.js");
 var r = require("./0.js");
 var o = require("./82.js");
 var a = [].slice;

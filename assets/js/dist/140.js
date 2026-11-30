@@ -1,7 +1,7 @@
-var n = require("./22.js");
+var n = require("./core-js-_has.js");
 var r = require("./24.js");
 var o = require("./74.js")(false);
-var a = require("./98.js")("IE_PROTO");
+var a = require("./core-js-_shared-key.js")("IE_PROTO");
 module.exports = function (e, t) {
   var i;
   var s = r(e);

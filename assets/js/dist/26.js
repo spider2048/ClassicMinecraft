@@ -1,4 +1,4 @@
-var n = require("./3.js");
+var n = require("./core-js-_fails.js");
 module.exports = function (e, t) {
   return !!e && n(function () {
     if (t) {

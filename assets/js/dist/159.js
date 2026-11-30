@@ -2,20 +2,20 @@ var n;
 var r;
 var o;
 var a;
-var s = require("./47.js");
-var c = require("./5.js");
-var u = require("./34.js");
-var l = require("./66.js");
+var s = require("./core-js-_library.js");
+var c = require("./core-js-_global.js");
+var u = require("./core-js-_ctx.js");
+var l = require("./core-js-_classof.js");
 var h = require("./0.js");
 var f = require("./6.js");
-var d = require("./35.js");
-var p = require("./60.js");
+var d = require("./core-js-_a-function.js");
+var p = require("./core-js-_an-instance.js");
 var m = require("./81.js");
 var g = require("./67.js");
 var _ = require("./120.js").set;
 var v = require("./342.js")();
 var y = require("./160.js");
-var b = require("./343.js");
+var b = require("./core-js-_perform.js");
 var E = require("./82.js");
 var T = require("./161.js");
 var A = c.TypeError;
@@ -208,7 +208,7 @@ if (!w) {
     this._v = undefined;
     this._h = 0;
     this._n = false;
-  }).prototype = require("./61.js")(P.prototype, {
+  }).prototype = require("./core-js-_redefine-all.js")(P.prototype, {
     then: function (e, t) {
       var i = O(g(this, P));
       i.ok = typeof e != "function" || e;
@@ -246,7 +246,7 @@ h(h.G + h.W + h.F * !w, {
 });
 require("./56.js")(P, "Promise");
 require("./59.js")("Promise");
-a = require("./14.js").Promise;
+a = require("./core-js-_core.js").Promise;
 h(h.S + h.F * !w, "Promise", {
   reject: function (e) {
     var t = O(this);

@@ -1,7 +1,7 @@
 var n = require("./0.js");
-var r = require("./20.js");
-var o = require("./39.js");
-n(n.P + n.F * require("./3.js")(function () {
+var r = require("./core-js-_to-object.js");
+var o = require("./core-js-_to-primitive.js");
+n(n.P + n.F * require("./core-js-_fails.js")(function () {
   return new Date(NaN).toJSON() !== null || Date.prototype.toJSON.call({
     toISOString: function () {
       return 1;

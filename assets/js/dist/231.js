@@ -9,16 +9,16 @@ function n(e) {
     }
   })(e);
 }
-var r = require("./5.js");
-var o = require("./22.js");
-var a = require("./13.js");
+var r = require("./core-js-_global.js");
+var o = require("./core-js-_has.js");
+var a = require("./core-js-_descriptors.js");
 var s = require("./0.js");
-var c = require("./19.js");
-var u = require("./40.js").KEY;
-var l = require("./3.js");
-var h = require("./96.js");
+var c = require("./core-js-_redefine.js");
+var u = require("./core-js-_meta.js").KEY;
+var l = require("./core-js-_fails.js");
+var h = require("./core-js-_shared.js");
 var f = require("./56.js");
-var d = require("./46.js");
+var d = require("./core-js-_uid.js");
 var p = require("./8.js");
 var m = require("./97.js");
 var g = require("./139.js");
@@ -27,12 +27,12 @@ var v = require("./100.js");
 var y = require("./4.js");
 var b = require("./6.js");
 var E = require("./24.js");
-var T = require("./39.js");
-var A = require("./45.js");
+var T = require("./core-js-_to-primitive.js");
+var A = require("./core-js-_property-desc.js");
 var x = require("./50.js");
 var S = require("./142.js");
 var C = require("./29.js");
-var P = require("./12.js");
+var P = require("./core-js-_object-dp.js");
 var R = require("./48.js");
 var M = C.f;
 var O = P.f;
@@ -173,10 +173,10 @@ if (!z) {
   });
   C.f = Z;
   P.f = K;
-  require("./51.js").f = S.f = J;
-  require("./65.js").f = q;
-  require("./75.js").f = $;
-  if (a && !require("./47.js")) {
+  require("./core-js-_object-gopn.js").f = S.f = J;
+  require("./core-js-_object-pie.js").f = q;
+  require("./core-js-_object-gops.js").f = $;
+  if (a && !require("./core-js-_library.js")) {
     c(G, "propertyIsEnumerable", q, true);
   }
   m.f = function (e) {
@@ -264,7 +264,7 @@ if (D) {
   });
 }
 if (!I.prototype[B]) {
-  require("./23.js")(I.prototype, B, I.prototype.valueOf);
+  require("./core-js-_hide.js")(I.prototype, B, I.prototype.valueOf);
 }
 f(I, "Symbol");
 f(Math, "Math", true);

@@ -1,6 +1,6 @@
 var n = require("./0.js");
 var r = require("./24.js");
-var o = require("./28.js");
+var o = require("./core-js-_to-integer.js");
 var a = require("./10.js");
 var s = [].lastIndexOf;
 var c = !!s && 1 / [1].lastIndexOf(1, -0) < 0;

@@ -1,9 +1,9 @@
-var n = require("./5.js");
+var n = require("./core-js-_global.js");
 var r = require("./120.js").set;
 var o = n.MutationObserver || n.WebKitMutationObserver;
 var a = n.process;
 var s = n.Promise;
-var c = require("./36.js")(a) == "process";
+var c = require("./core-js-_cof.js")(a) == "process";
 module.exports = function () {
   var e;
   var t;

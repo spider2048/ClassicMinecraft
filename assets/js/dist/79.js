@@ -9,7 +9,7 @@ function n(e) {
     }
   })(e);
 }
-var r = require("./66.js");
+var r = require("./core-js-_classof.js");
 var o = RegExp.prototype.exec;
 module.exports = function (e, t) {
   var i = e.exec;

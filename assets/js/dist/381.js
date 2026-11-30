@@ -1,2 +1,2 @@
 require("./382.js");
-module.exports = require("./14.js").Object.getOwnPropertyDescriptors;
+module.exports = require("./core-js-_core.js").Object.getOwnPropertyDescriptors;

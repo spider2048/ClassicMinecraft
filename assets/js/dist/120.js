@@ -1,11 +1,11 @@
 var n;
 var r;
 var o;
-var a = require("./34.js");
+var a = require("./core-js-_ctx.js");
 var s = require("./146.js");
 var c = require("./101.js");
 var u = require("./95.js");
-var l = require("./5.js");
+var l = require("./core-js-_global.js");
 var h = l.process;
 var f = l.setImmediate;
 var d = l.clearImmediate;
@@ -39,7 +39,7 @@ if (!f || !d) {
   d = function (e) {
     delete _[e];
   };
-  if (require("./36.js")(h) == "process") {
+  if (require("./core-js-_cof.js")(h) == "process") {
     n = function (e) {
       h.nextTick(a(v, e, 1));
     };

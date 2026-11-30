@@ -1,6 +1,6 @@
 var n = require("./24.js");
 var r = require("./10.js");
-var o = require("./49.js");
+var o = require("./core-js-_to-length.js");
 module.exports = function (e) {
   return function (t, i, a) {
     var s;

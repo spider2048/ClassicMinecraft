@@ -1,9 +1,9 @@
 var n = require("./0.js");
-var r = require("./35.js");
+var r = require("./core-js-_a-function.js");
 var o = require("./4.js");
-var a = (require("./5.js").Reflect || {}).apply;
+var a = (require("./core-js-_global.js").Reflect || {}).apply;
 var s = Function.apply;
-n(n.S + n.F * !require("./3.js")(function () {
+n(n.S + n.F * !require("./core-js-_fails.js")(function () {
   a(function () {});
 }), "Reflect", {
   apply: function (e, t, i) {

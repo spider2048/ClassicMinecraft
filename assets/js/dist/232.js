@@ -1,6 +1,6 @@
 var n = require("./48.js");
-var r = require("./75.js");
-var o = require("./65.js");
+var r = require("./core-js-_object-gops.js");
+var o = require("./core-js-_object-pie.js");
 module.exports = function (e) {
   var t = n(e);
   var i = r.f;

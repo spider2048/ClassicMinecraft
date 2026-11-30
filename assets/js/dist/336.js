@@ -1,16 +1,16 @@
-var n = require("./5.js");
+var n = require("./core-js-_global.js");
 var r = require("./104.js");
-var o = require("./12.js").f;
-var a = require("./51.js").f;
+var o = require("./core-js-_object-dp.js").f;
+var a = require("./core-js-_object-gopn.js").f;
 var s = require("./111.js");
-var c = require("./78.js");
+var c = require("./core-js-_flags.js");
 var u = n.RegExp;
 var l = u;
 var h = u.prototype;
 var f = /a/g;
 var d = /a/g;
 var p = new u(f) !== f;
-if (require("./13.js") && (!p || require("./3.js")(function () {
+if (require("./core-js-_descriptors.js") && (!p || require("./core-js-_fails.js")(function () {
   d[require("./8.js")("match")] = false;
   return u(f) != f || u(d) == d || u(f, "i") != "/a/i";
 }))) {
@@ -42,6 +42,6 @@ if (require("./13.js") && (!p || require("./3.js")(function () {
   }
   h.constructor = u;
   u.prototype = h;
-  require("./19.js")(n, "RegExp", u);
+  require("./core-js-_redefine.js")(n, "RegExp", u);
 }
 require("./59.js")("RegExp");

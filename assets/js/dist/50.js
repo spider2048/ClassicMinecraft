@@ -1,7 +1,7 @@
 var n = require("./4.js");
 var r = require("./141.js");
-var o = require("./99.js");
-var a = require("./98.js")("IE_PROTO");
+var o = require("./core-js-_enum-bug-keys.js");
+var a = require("./core-js-_shared-key.js")("IE_PROTO");
 function s() {}
 function c() {
   var e;

@@ -9,15 +9,15 @@ function n(e) {
     }
   })(e);
 }
-var r = require("./46.js")("meta");
+var r = require("./core-js-_uid.js")("meta");
 var o = require("./6.js");
-var a = require("./22.js");
-var s = require("./12.js").f;
+var a = require("./core-js-_has.js");
+var s = require("./core-js-_object-dp.js").f;
 var c = 0;
 var u = Object.isExtensible || function () {
   return true;
 };
-var l = !require("./3.js")(function () {
+var l = !require("./core-js-_fails.js")(function () {
   return u(Object.preventExtensions({}));
 });
 function h(e) {

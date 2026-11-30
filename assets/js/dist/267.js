@@ -1,5 +1,5 @@
 var n = require("./0.js");
-var r = require("./151.js");
+var r = require("./core-js-_math-log1p.js");
 var o = Math.sqrt;
 var a = Math.acosh;
 n(n.S + n.F * (!a || Math.floor(a(Number.MAX_VALUE)) != 710 || a(Infinity) != Infinity), "Math", {

@@ -1,6 +1,6 @@
 var n = require("./0.js");
-var r = require("./3.js");
-var o = require("./37.js");
+var r = require("./core-js-_fails.js");
+var o = require("./core-js-_defined.js");
 var a = /"/g;
 function s(e, t, i, n) {
   var r = String(o(e));
