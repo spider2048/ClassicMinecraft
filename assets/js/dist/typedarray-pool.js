@@ -1,7 +1,7 @@
 var e = require("./core-js-global.js");
 var n = require("./buffer-browser.js").Buffer;
-var r = require("./126.js");
-var o = require("./484.js");
+var r = require("./bit-twiddle.js");
+var o = require("./dup.js");
 e.__TYPEDARRAY_POOL ||= {
   UINT8: o([32, 0]),
   UINT16: o([32, 0]),

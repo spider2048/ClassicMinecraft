@@ -1,6 +1,6 @@
 var n = require("./inherits.js");
-var r = require("./197.js");
-var o = require("./63.js");
+var r = require("./sha.js-sha256.js");
+var o = require("./sha.js-hash.js");
 var a = require("./safe-buffer.js").Buffer;
 var s = new Array(64);
 function c() {

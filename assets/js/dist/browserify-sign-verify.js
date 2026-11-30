@@ -1,8 +1,8 @@
 var t = require("./buffer-browser.js").Buffer;
 var n = require("./bn.js");
 var r = require("./elliptic.js").ec;
-var o = require("./92.js");
-var a = require("./222.js");
+var o = require("./parse-asn1-index.js");
+var a = require("./browserify-sign-curves.js");
 function s(e, t) {
   if (e.cmpn(0) <= 0) {
     throw new Error("invalid sig");

@@ -1,10 +1,10 @@
-var n = require("./53.js");
+var n = require("./randombytes-browser.js");
 module.exports = v;
 v.simpleSieve = g;
 v.fermatTest = _;
 var r = require("./bn.js");
 var o = new r(24);
-var a = new (require("./212.js"))();
+var a = new (require("./miller-rabin.js"))();
 var s = new r(1);
 var c = new r(2);
 var u = new r(5);

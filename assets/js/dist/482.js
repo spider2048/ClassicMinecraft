@@ -1,4 +1,4 @@
-var n = require("./483.js");
+var n = require("./box-intersect.js");
 module.exports = function (e) {
   return {
     name: "collideEntities",

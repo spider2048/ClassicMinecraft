@@ -1,10 +1,10 @@
 var t = require("./buffer-browser.js").Buffer;
-var n = require("./199.js");
-var r = require("./134.js");
+var n = require("./create-hmac-browser.js");
+var r = require("./browserify-rsa.js");
 var o = require("./elliptic.js").ec;
 var a = require("./bn.js");
-var s = require("./92.js");
-var c = require("./222.js");
+var s = require("./parse-asn1-index.js");
+var c = require("./browserify-sign-curves.js");
 function u(e, i, r, o) {
   if ((e = new t(e.toArray())).length < i.byteLength()) {
     var a = new t(i.byteLength() - e.length);

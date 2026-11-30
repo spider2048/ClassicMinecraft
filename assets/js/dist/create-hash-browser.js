@@ -1,7 +1,7 @@
 var n = require("./inherits.js");
 var r = require("./create-hash-md5.js");
-var o = require("./129.js");
-var a = require("./130.js");
+var o = require("./ripemd160.js");
+var a = require("./sha.js-index.js");
 var s = require("./cipher-base.js");
 function c(e) {
   s.call(this, "digest");

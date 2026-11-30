@@ -1,10 +1,10 @@
 var t = require("./buffer-browser.js").Buffer;
-var n = require("./69.js");
+var n = require("./create-hash-browser.js");
 var r = require("./stream-legacy-facade.js");
 var o = require("./inherits.js");
-var a = require("./548.js");
-var s = require("./584.js");
-var c = require("./201.js");
+var a = require("./browserify-sign-sign.js");
+var s = require("./browserify-sign-verify.js");
+var c = require("./browserify-sign-algorithms.js");
 function u(e) {
   r.Writable.call(this);
   var t = c[e];

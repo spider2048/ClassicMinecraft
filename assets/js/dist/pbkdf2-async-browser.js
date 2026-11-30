@@ -2,9 +2,9 @@ var t = require("./core-js-global.js");
 var n = require("./es6-promise-alias.js");
 var r = require("./process-browser.js");
 var o;
-var a = require("./203.js");
-var s = require("./204.js");
-var c = require("./205.js");
+var a = require("./pbkdf2-precondition.js");
+var s = require("./pbkdf2-default-encoding.js");
+var c = require("./pbkdf2-sync-browser.js");
 var u = require("./safe-buffer.js").Buffer;
 var l = t.crypto && t.crypto.subtle;
 var h = {

@@ -1,5 +1,5 @@
-exports.publicEncrypt = require("./587.js");
-exports.privateDecrypt = require("./588.js");
+exports.publicEncrypt = require("./public-encrypt-public.js");
+exports.privateDecrypt = require("./public-encrypt-private.js");
 exports.privateEncrypt = function (e, i) {
   return exports.publicEncrypt(e, i, true);
 };

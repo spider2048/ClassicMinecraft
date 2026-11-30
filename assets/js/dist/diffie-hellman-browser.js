@@ -1,7 +1,7 @@
 var e = require("./buffer-browser.js").Buffer;
-var n = require("./211.js");
-var r = require("./545.js");
-var o = require("./546.js");
+var n = require("./diffie-hellman-generate-prime.js");
+var r = require("./diffie-hellman-primes.js");
+var o = require("./diffie-hellman-dh.js");
 var a = {
   binary: true,
   hex: true,

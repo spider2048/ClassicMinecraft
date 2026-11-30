@@ -1,13 +1,13 @@
 var t = require("./buffer-browser.js").Buffer;
 var n = require("./bn.js");
-var r = new (require("./212.js"))();
+var r = new (require("./miller-rabin.js"))();
 var o = new n(24);
 var a = new n(11);
 var s = new n(10);
 var c = new n(3);
 var u = new n(7);
-var l = require("./211.js");
-var h = require("./53.js");
+var l = require("./diffie-hellman-generate-prime.js");
+var h = require("./randombytes-browser.js");
 function f(e, i) {
   i = i || "utf8";
   if (!t.isBuffer(e)) {

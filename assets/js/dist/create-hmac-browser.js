@@ -1,10 +1,10 @@
 var n = require("./inherits.js");
-var r = require("./522.js");
+var r = require("./create-hmac-legacy.js");
 var o = require("./cipher-base.js");
 var a = require("./safe-buffer.js").Buffer;
-var s = require("./200.js");
-var c = require("./129.js");
-var u = require("./130.js");
+var s = require("./create-hash-md5-digest.js");
+var c = require("./ripemd160.js");
+var u = require("./sha.js-index.js");
 var l = a.alloc(128);
 function h(e, t) {
   o.call(this, "digest");

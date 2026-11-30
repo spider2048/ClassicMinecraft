@@ -26,10 +26,10 @@ function o(e) {
   })(e);
 }
 module.exports = f;
-var a = require("./400.js")("simple-peer");
+var a = require("./debug-browser.js")("simple-peer");
 var s = require("./403.js");
 var c = require("./inherits.js");
-var u = require("./53.js");
+var u = require("./randombytes-browser.js");
 var l = require("./stream-legacy.js");
 var h = 5000;
 function f(e) {

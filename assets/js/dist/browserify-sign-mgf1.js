@@ -1,4 +1,4 @@
-var n = require("./69.js");
+var n = require("./create-hash-browser.js");
 var r = require("./safe-buffer.js").Buffer;
 function o(e) {
   var t = r.allocUnsafe(4);

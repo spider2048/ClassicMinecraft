@@ -4,7 +4,7 @@ function r() {
   throw new Error("secure random number generation not supported by this browser\nuse chrome, FireFox or Internet Explorer 11");
 }
 var o = require("./safe-buffer.js");
-var a = require("./53.js");
+var a = require("./randombytes-browser.js");
 var s = o.Buffer;
 var c = o.kMaxLength;
 var u = e.crypto || e.msCrypto;

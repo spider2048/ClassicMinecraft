@@ -1,5 +1,5 @@
 module.exports = r;
-var n = require("./186.js")._extend;
+var n = require("./util-browser.js")._extend;
 function r() {
   this.components = {};
   this.comps = this.components;

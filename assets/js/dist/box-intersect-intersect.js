@@ -134,14 +134,14 @@ module.exports = function (e, t, i, o, l, P, R, M, O) {
     }
   }
 };
-var n = require("./125.js");
-var r = require("./126.js");
-var o = require("./487.js");
+var n = require("./typedarray-pool.js");
+var r = require("./bit-twiddle.js");
+var o = require("./box-intersect-brute.js");
 var a = o.partial;
 var s = o.full;
-var c = require("./192.js");
-var u = require("./488.js");
-var l = require("./193.js");
+var c = require("./box-intersect-sweep.js");
+var u = require("./box-intersect-median.js");
+var l = require("./box-intersect-partition.js");
 var h = 128;
 var f = 4194304;
 var d = 4194304;

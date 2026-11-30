@@ -1,6 +1,6 @@
 var t = require("./buffer-browser.js").Buffer;
 var n = require("./bn.js");
-var r = require("./53.js");
+var r = require("./randombytes-browser.js");
 function o(e, i) {
   var r = function (e) {
     var t = a(e);

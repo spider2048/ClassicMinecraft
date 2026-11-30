@@ -1,10 +1,10 @@
-var n = require("./92.js");
-var r = require("./223.js");
-var o = require("./224.js");
+var n = require("./parse-asn1-index.js");
+var r = require("./browserify-sign-mgf1.js");
+var o = require("./browserify-sign-xor.js");
 var a = require("./bn.js");
-var s = require("./134.js");
-var c = require("./69.js");
-var u = require("./225.js");
+var s = require("./browserify-rsa.js");
+var c = require("./create-hash-browser.js");
+var u = require("./browserify-rsa-encrypt.js");
 var l = require("./safe-buffer.js").Buffer;
 module.exports = function (e, t, i) {
   var h;

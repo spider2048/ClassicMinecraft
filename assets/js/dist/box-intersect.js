@@ -22,9 +22,9 @@ module.exports = function (e, t, i) {
   var r;
 };
 var n;
-var r = require("./125.js");
-var o = require("./192.js");
-var a = require("./486.js");
+var r = require("./typedarray-pool.js");
+var o = require("./box-intersect-sweep.js");
+var a = require("./box-intersect-intersect.js");
 function s(e, t) {
   for (var i = 0; i < e; ++i) {
     if (!(t[i] <= t[i + e])) {

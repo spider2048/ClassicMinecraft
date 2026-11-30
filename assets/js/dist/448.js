@@ -10,7 +10,7 @@ function n(e) {
   })(e);
 }
 var r = require("./events.js").EventEmitter;
-var o = require("./186.js");
+var o = require("./util-browser.js");
 var a = require("./450.js");
 var s = require("./451.js");
 var c = require("./452.js");

@@ -297,9 +297,9 @@ module.exports = {
     }
   }
 };
-var n = require("./125.js");
-var r = require("./126.js");
-var o = require("./485.js");
+var n = require("./typedarray-pool.js");
+var r = require("./bit-twiddle.js");
+var o = require("./box-intersect-sort.js");
 var a = 268435456;
 var s = n.mallocInt32(1024);
 var c = n.mallocInt32(1024);

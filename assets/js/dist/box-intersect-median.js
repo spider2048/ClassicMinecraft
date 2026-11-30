@@ -75,7 +75,7 @@ module.exports = function (e, t, i, a, s, c) {
   }
   return n(e, t, i, h, s, c, s[f * h + t]);
 };
-var n = require("./193.js")("lo<p0", ["p0"]);
+var n = require("./box-intersect-partition.js")("lo<p0", ["p0"]);
 var r = 8;
 function o(e, t, i, n, r, o) {
   for (var a = e * 2, s = a * (i + 1) + t, c = i + 1; c < n; ++c, s += a) {

@@ -1,5 +1,5 @@
 var t = require("./buffer-browser.js").Buffer;
-var n = require("./513.js");
+var n = require("./crypto-browserify.js");
 module.exports = function (e, i) {
   if (t.isBuffer(e)) {
     i = e;
