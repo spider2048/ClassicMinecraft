@@ -1,1 +1,17 @@
 /temp/
+tools/graph/node_modules/
+tools/graph/out/
+.claude/
+.pi/
+**/__pycache__/
+
+AGENTS.md
+PROCEDURE.md
+regraph/
+tools/
+
+explorer-session.json
+classic_minecraft
+*.wal
+
+deobfuscated.js
