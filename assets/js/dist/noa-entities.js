@@ -1,7 +1,7 @@
-var n = require("./32.js");
-var r = require("./87.js");
+var n = require("./extend-3.0.2.js");
+var r = require("./aabb-3d.js");
 var o = require("./gl-matrix-vec3.js");
-var a = require("./475.js");
+var a = require("./ent-comp.js");
 module.exports = function (e, t) {
   return new c(e, t);
 };
@@ -14,18 +14,18 @@ function c(e, t) {
   t = n(s, t);
   this.names = {};
   var r = t.shadowDistance;
-  this.names.position = this.createComponent(require("./476.js")(e));
-  this.names.physics = this.createComponent(require("./477.js")(e));
-  this.names.followsEntity = this.createComponent(require("./478.js")(e));
-  this.names.mesh = this.createComponent(require("./479.js")(e));
-  this.names.shadow = this.createComponent(require("./480.js")(e, r));
-  this.names.collideTerrain = this.createComponent(require("./481.js")(e));
-  this.names.collideEntities = this.createComponent(require("./482.js")(e));
-  this.names.every = this.createComponent(require("./489.js")(e));
-  this.names.smoothCamera = this.createComponent(require("./490.js")(e));
-  this.names.movement = this.createComponent(require("./491.js")(e));
-  this.names.receivesInputs = this.createComponent(require("./492.js")(e));
-  this.names.fadeOnZoom = this.createComponent(require("./493.js")(e));
+  this.names.position = this.createComponent(require("./noa-component-position.js")(e));
+  this.names.physics = this.createComponent(require("./noa-component-physics.js")(e));
+  this.names.followsEntity = this.createComponent(require("./noa-component-follows-entity.js")(e));
+  this.names.mesh = this.createComponent(require("./noa-component-mesh.js")(e));
+  this.names.shadow = this.createComponent(require("./noa-component-shadow.js")(e, r));
+  this.names.collideTerrain = this.createComponent(require("./noa-component-collide-terrain.js")(e));
+  this.names.collideEntities = this.createComponent(require("./noa-component-collide-entities.js")(e));
+  this.names.every = this.createComponent(require("./noa-component-every.js")(e));
+  this.names.smoothCamera = this.createComponent(require("./noa-component-smooth-camera.js")(e));
+  this.names.movement = this.createComponent(require("./noa-component-movement.js")(e));
+  this.names.receivesInputs = this.createComponent(require("./noa-component-receives-inputs.js")(e));
+  this.names.fadeOnZoom = this.createComponent(require("./noa-component-fade-on-zoom.js")(e));
   this.isPlayer = function (t) {
     return t === e.playerEntity;
   };

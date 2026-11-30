@@ -1,4 +1,4 @@
-var n = require("./32.js");
+var n = require("./extend-3.0.2.js");
 module.exports = function (e, t) {
   return new s(e, t);
 };

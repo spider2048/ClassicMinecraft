@@ -1,13 +1,13 @@
-var n = require("./188.js");
-var r = require("./88.js");
+var n = require("./noa-chunk-constants.js");
+var r = require("./ndarray.js");
 window.ndarray = r;
 module.exports = m;
 var o;
 var a;
 var s;
 var c;
-var u = require("./462.js");
-var l = require("./465.js");
+var u = require("./noa-terrain-mesher.js");
+var l = require("./noa-object-mesher.js");
 var h = n.ID_MASK;
 n.VAR_MASK;
 var f = n.SOLID_BIT;

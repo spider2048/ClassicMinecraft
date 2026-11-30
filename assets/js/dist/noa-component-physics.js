@@ -1,5 +1,5 @@
 var n = require("./gl-matrix-vec3.js");
-require("./87.js");
+require("./aabb-3d.js");
 module.exports = function (e) {
   var t = n.create();
   return {

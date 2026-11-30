@@ -292,7 +292,7 @@ var c = function () {
       this.worldInitialized = false;
       this.client = null;
       this.network = e.network;
-      var r = require("./412.js");
+      var r = require("./noa-engine-0.20.x.js");
       var s = require("./495.js");
       this.soundPlayer = require("./497.js")();
       var c;

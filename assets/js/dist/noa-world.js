@@ -1,8 +1,8 @@
-var n = require("./32.js");
-require("./88.js");
-var r = require("./460.js");
+var n = require("./extend-3.0.2.js");
+require("./ndarray.js");
+var r = require("./ndarray-hash.js");
 var o = require("./events.js").EventEmitter;
-var a = require("./461.js");
+var a = require("./noa-chunk.js");
 module.exports = function (e, t) {
   return new c(e, t);
 };

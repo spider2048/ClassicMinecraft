@@ -1,4 +1,4 @@
-var n = require("./185.js");
+var n = require("./iota-array.js");
 var r = require("./is-buffer.js");
 var o = typeof Float64Array != "undefined";
 function a(e, t) {

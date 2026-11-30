@@ -1,6 +1,6 @@
-var n = require("./470.js");
+var n = require("./voxel-physics-engine.js");
 var r = require("./gl-matrix-vec3.js");
-var o = require("./32.js");
+var o = require("./extend-3.0.2.js");
 module.exports = function (e, t) {
   return function (e, t) {
     t = o({}, a, t);

@@ -1,4 +1,4 @@
-var n = require("./88.js");
+var n = require("./ndarray.js");
 var r = typeof Map != "undefined";
 function o(e) {
   this.length = e;

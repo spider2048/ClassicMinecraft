@@ -1,6 +1,6 @@
-var n = require("./190.js");
+var n = require("./vkey.js");
 var r = require("./events.js").EventEmitter;
-var o = require("./468.js");
+var o = require("./mousewheel-polyfill-2.js");
 function a(e, t) {
   this.element = e || document;
   t = t || {};

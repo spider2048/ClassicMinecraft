@@ -61,7 +61,7 @@ module.exports = function (e, t) {
   e.rendering.addDynamicMesh(c);
   var r = e.worldSize * 4;
   var o = e.worldSize * 1 + t * 2;
-  var s = require("./189.js")(e);
+  var s = require("./noa-water-dynamic-texture.js")(e);
   var a = BABYLON.MeshBuilder.CreatePlane("water", {
     height: o,
     width: r

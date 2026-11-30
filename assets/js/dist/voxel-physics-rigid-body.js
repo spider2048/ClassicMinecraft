@@ -1,4 +1,4 @@
-var n = require("./191.js");
+var n = require("./aabb-3d-2.js");
 var r = require("./gl-matrix-vec3.js");
 function o(e, t, i, o, a, s, c) {
   this.aabb = new n(e.base, e.vec);

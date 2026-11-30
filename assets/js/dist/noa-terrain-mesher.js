@@ -173,7 +173,7 @@ function r() {
         var s = e.rendering.getScene();
         var c = new BABYLON.Texture(n, s, true, false, BABYLON.Texture.NEAREST_SAMPLINGMODE);
         if (t == 12) {
-          var u = require("./463.js")(e);
+          var u = require("./noa-lava-dynamic-texture.js")(e);
           c = u.texture;
         }
         if (r.textureAlpha) {
@@ -183,7 +183,7 @@ function r() {
             if (e.waterTexture) {
               a.diffuseTexture = e.waterTexture;
             } else {
-              var l = require("./189.js")(e);
+              var l = require("./noa-water-dynamic-texture.js")(e);
               a.diffuseTexture = l.texture;
             }
             a.useAlphaFromDiffuseTexture = true;
@@ -207,7 +207,7 @@ function r() {
   }
 }
 function o() {
-  var e = require("./188.js");
+  var e = require("./noa-chunk-constants.js");
   var t = e.ID_MASK;
   e.VAR_MASK;
   var r = e.SOLID_BIT;
@@ -288,7 +288,7 @@ function o() {
     }
     return f;
   };
-  var h = require("./464.js");
+  var h = require("./noa-hash-function.js");
   function f(e, t, i, n) {
     var r = e & o;
     var a = t & o;

@@ -1,5 +1,5 @@
-var n = require("./32.js");
-var r = require("./448.js");
+var n = require("./extend-3.0.2.js");
+var r = require("./game-shell.js");
 var o = require("./events.js").EventEmitter;
 function a(e, t) {
   var i;

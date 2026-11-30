@@ -1,5 +1,5 @@
-var n = require("./467.js");
-var r = require("./32.js");
+var n = require("./game-inputs.js");
+var r = require("./extend-3.0.2.js");
 module.exports = function (e, t, i) {
   return function (e, t, i) {
     t = r({}, o, t);

@@ -11,16 +11,16 @@ function n(e) {
 }
 var r = require("./events.js").EventEmitter;
 var o = require("./util-browser.js");
-var a = require("./450.js");
-var s = require("./451.js");
-var c = require("./452.js");
-var u = require("./453.js");
-var l = require("./454.js");
-var h = require("./185.js");
+var a = require("./domready.js");
+var s = require("./vkey-extended.js");
+var c = require("./invert-hash.js");
+var u = require("./uniq.js");
+var l = require("./binary-search-bounds.js");
+var h = require("./iota-array.js");
 var f = Math.min;
-require("./455.js");
-var d = require("./456.js");
-var p = require("./457.js");
+require("./raf-polyfill.js");
+var d = require("./mousewheel-polyfill.js");
+var p = require("./hrtime-polyfill.js");
 var m = function () {
   var e;
   var t;

@@ -1,8 +1,8 @@
-var n = require("./32.js");
-var r = require("./191.js");
+var n = require("./extend-3.0.2.js");
+var r = require("./aabb-3d-2.js");
 var o = require("./gl-matrix-vec3.js");
-var a = require("./187.js");
-var s = require("./471.js");
+var a = require("./voxel-aabb-sweep.js");
+var s = require("./voxel-physics-rigid-body.js");
 module.exports = function (e, t, i) {
   return new u(e, t, i);
 };

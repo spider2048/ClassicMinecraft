@@ -396,7 +396,7 @@ exports.isFunction = x;
 exports.isPrimitive = function (e) {
   return e === null || typeof e == "boolean" || typeof e == "number" || typeof e == "string" || r(e) === "symbol" || e === undefined;
 };
-exports.isBuffer = require("./449.js");
+exports.isBuffer = require("./legacy-is-buffer.js");
 var P = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 function R(e, t) {
   return Object.prototype.hasOwnProperty.call(e, t);
