@@ -1,5 +1,5 @@
 var n = require("./core-js-_export.js");
-var r = require("./102.js");
+var r = require("./core-js-_set-proto.js");
 if (r) {
   n(n.S, "Reflect", {
     setPrototypeOf: function (e, t) {

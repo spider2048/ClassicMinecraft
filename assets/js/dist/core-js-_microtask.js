@@ -1,5 +1,5 @@
 var n = require("./core-js-_global.js");
-var r = require("./120.js").set;
+var r = require("./core-js-_task.js").set;
 var o = n.MutationObserver || n.WebKitMutationObserver;
 var a = n.process;
 var s = n.Promise;

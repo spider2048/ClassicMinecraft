@@ -1,6 +1,6 @@
 var n = require("./core-js-_is-regexp.js");
 var r = require("./core-js-_an-object.js");
-var o = require("./67.js");
+var o = require("./core-js-_species-constructor.js");
 var a = require("./core-js-_advance-string-index.js");
 var s = require("./core-js-_to-length.js");
 var c = require("./core-js-_regexp-exec-abstract.js");

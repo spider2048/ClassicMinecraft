@@ -1,12 +1,12 @@
 var n = require("./core-js-_export.js");
 var r = require("./core-js-_typed.js");
-var o = require("./121.js");
+var o = require("./core-js-_typed-buffer.js");
 var a = require("./core-js-_an-object.js");
 var s = require("./core-js-_to-absolute-index.js");
 var c = require("./core-js-_to-length.js");
 var u = require("./core-js-_is-object.js");
 var l = require("./core-js-_global.js").ArrayBuffer;
-var h = require("./67.js");
+var h = require("./core-js-_species-constructor.js");
 var f = o.ArrayBuffer;
 var d = o.DataView;
 var p = r.ABV && l.isView;

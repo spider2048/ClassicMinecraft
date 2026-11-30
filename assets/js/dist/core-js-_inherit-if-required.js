@@ -1,5 +1,5 @@
 var n = require("./core-js-_is-object.js");
-var r = require("./102.js").set;
+var r = require("./core-js-_set-proto.js").set;
 module.exports = function (e, t, i) {
   var o;
   var a = t.constructor;

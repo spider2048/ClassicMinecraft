@@ -15,7 +15,7 @@ if (require("./core-js-_descriptors.js")) {
   var a = require("./core-js-_fails.js");
   var s = require("./core-js-_export.js");
   var c = require("./core-js-_typed.js");
-  var u = require("./121.js");
+  var u = require("./core-js-_typed-buffer.js");
   var l = require("./core-js-_ctx.js");
   var h = require("./core-js-_an-instance.js");
   var f = require("./core-js-_property-desc.js");
@@ -39,7 +39,7 @@ if (require("./core-js-_descriptors.js")) {
   var O = require("./core-js-_wks.js");
   var w = require("./core-js-_array-methods.js");
   var I = require("./core-js-_array-includes.js");
-  var D = require("./67.js");
+  var D = require("./core-js-_species-constructor.js");
   var L = require("./core-js-es6.array.iterator.js");
   var F = require("./core-js-_iterators.js");
   var B = require("./core-js-_iter-detect.js");

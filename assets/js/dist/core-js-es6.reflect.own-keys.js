@@ -1,4 +1,4 @@
 var n = require("./core-js-_export.js");
 n(n.S, "Reflect", {
-  ownKeys: require("./165.js")
+  ownKeys: require("./core-js-_own-keys.js")
 });
