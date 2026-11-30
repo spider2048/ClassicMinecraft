@@ -1,6 +1,6 @@
 import * as Babylon from 'babylonjs'
 import type { Noa } from 'noa-engine'
-import createSteveMeshModule, { type SteveTorsoMesh } from './game-module-195.ts'
+import createSteveMeshModule, { type SteveTorsoMesh } from './steve-mesh.ts'
 
 interface RenderingWithScene {
   _scene: Babylon.Scene

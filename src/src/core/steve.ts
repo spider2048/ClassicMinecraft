@@ -1,6 +1,6 @@
 import type { Noa } from 'noa-engine'
-import createSteveMeshModule from './game-module-195.ts'
-import createSteveAI, { type SteveAI } from './game-module-511.ts'
+import createSteveMeshModule from './steve-mesh.ts'
+import createSteveAI, { type SteveAI } from './steve-ai.ts'
 
 interface EntityManager {
   add(

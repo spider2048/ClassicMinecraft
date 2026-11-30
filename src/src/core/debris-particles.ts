@@ -1,6 +1,6 @@
 import * as Babylon from 'babylonjs'
 import type { Noa } from 'noa-engine'
-import ParticleSystem, { type Particle } from './game-module-496.ts'
+import ParticleSystem, { type Particle } from './particle-system.ts'
 
 interface ParticleRendering {
   getScene(): Babylon.Scene
