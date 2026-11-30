@@ -12,7 +12,7 @@ exports.define = function (e, t) {
 o.prototype._createNamed = function (e) {
   var t;
   try {
-    t = require("./572.js").runInThisContext("(function " + this.name + "(entity) {\n  this._initNamed(entity);\n})");
+    t = require("./asn1-vm-browser.js").runInThisContext("(function " + this.name + "(entity) {\n  this._initNamed(entity);\n})");
   } catch (e) {
     t = function (e) {
       this._initNamed(e);

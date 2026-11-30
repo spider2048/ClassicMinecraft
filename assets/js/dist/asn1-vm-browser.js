@@ -9,7 +9,7 @@ function _typeof(e) {
     }
   })(e);
 }
-var indexOf = require("./573.js");
+var indexOf = require("./asn1-index-of.js");
 function Object_keys(e) {
   if (Object.keys) {
     return Object.keys(e);
