@@ -1,5 +1,5 @@
 var e = require("./es6-promise-alias.js");
-var n = require("./93.js");
+var n = require("./simple-peer.js");
 var r = n;
 var o = require("./55.js");
 var a = require("./18.js");

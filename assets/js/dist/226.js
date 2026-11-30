@@ -1,10 +1,10 @@
 var e = require("./es6-promise-alias.js");
-var n = require("./93.js");
+var n = require("./simple-peer.js");
 var r = n;
 var o = require("./55.js");
 var a = require("./18.js");
 var s = require("./7.js");
-var c = require("./227.js");
+var c = require("./crypto-random-id.js");
 function u(e, t, i) {
   if (t in e) {
     Object.defineProperty(e, t, {
